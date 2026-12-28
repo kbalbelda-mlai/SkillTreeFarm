@@ -2,6 +2,8 @@
 
 *There is always something new to learn, and always something new to grow.* 🌱
 
+[![Launch SkillTreeFarm](https://img.shields.io/badge/Launch-SkillTreeFarm-568B46?style=for-the-badge&logo=github&logoColor=white)](https://kbalbelda-mlai.github.io/SkillTreeFarm/)
+
 ## Overview
 
 SkillTreeFarm is an interactive learning management and portfolio visualization system that transforms personal learning achievements into a vibrant, evolving agricultural landscape.
