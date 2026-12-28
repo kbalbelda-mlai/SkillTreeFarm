@@ -6,7 +6,7 @@
     {
       "component_id": "BOT-001-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-001-01.png",
+      "path": "assets/botanical/BOT-001-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -16,7 +16,7 @@
     {
       "component_id": "BOT-001-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-001-02.png",
+      "path": "assets/botanical/BOT-001-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -26,7 +26,7 @@
     {
       "component_id": "BOT-001-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-001-03.png",
+      "path": "assets/botanical/BOT-001-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -36,7 +36,7 @@
     {
       "component_id": "BOT-001-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-001-04.png",
+      "path": "assets/botanical/BOT-001-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -46,7 +46,7 @@
     {
       "component_id": "BOT-001-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-001-05.png",
+      "path": "assets/botanical/BOT-001-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -56,7 +56,7 @@
     {
       "component_id": "BOT-001-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-001-06.png",
+      "path": "assets/botanical/BOT-001-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -66,7 +66,7 @@
     {
       "component_id": "BOT-001-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-001-07.png",
+      "path": "assets/botanical/BOT-001-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -76,7 +76,7 @@
     {
       "component_id": "BOT-002-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-002-01.png",
+      "path": "assets/botanical/BOT-002-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -86,7 +86,7 @@
     {
       "component_id": "BOT-002-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-002-02.png",
+      "path": "assets/botanical/BOT-002-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -96,7 +96,7 @@
     {
       "component_id": "BOT-002-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-002-03.png",
+      "path": "assets/botanical/BOT-002-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -106,7 +106,7 @@
     {
       "component_id": "BOT-002-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-002-04.png",
+      "path": "assets/botanical/BOT-002-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -116,7 +116,7 @@
     {
       "component_id": "BOT-002-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-002-05.png",
+      "path": "assets/botanical/BOT-002-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -126,7 +126,7 @@
     {
       "component_id": "BOT-002-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-002-06.png",
+      "path": "assets/botanical/BOT-002-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -136,7 +136,7 @@
     {
       "component_id": "BOT-002-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-002-07.png",
+      "path": "assets/botanical/BOT-002-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -146,7 +146,7 @@
     {
       "component_id": "BOT-003-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-003-01.png",
+      "path": "assets/botanical/BOT-003-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -156,7 +156,7 @@
     {
       "component_id": "BOT-003-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-003-02.png",
+      "path": "assets/botanical/BOT-003-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -166,7 +166,7 @@
     {
       "component_id": "BOT-003-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-003-03.png",
+      "path": "assets/botanical/BOT-003-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -176,7 +176,7 @@
     {
       "component_id": "BOT-003-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-003-04.png",
+      "path": "assets/botanical/BOT-003-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -186,7 +186,7 @@
     {
       "component_id": "BOT-003-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-003-05.png",
+      "path": "assets/botanical/BOT-003-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -196,7 +196,7 @@
     {
       "component_id": "BOT-003-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-003-06.png",
+      "path": "assets/botanical/BOT-003-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -206,7 +206,7 @@
     {
       "component_id": "BOT-003-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-003-07.png",
+      "path": "assets/botanical/BOT-003-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -216,7 +216,7 @@
     {
       "component_id": "BOT-004-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-004-01.png",
+      "path": "assets/botanical/BOT-004-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -226,7 +226,7 @@
     {
       "component_id": "BOT-004-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-004-02.png",
+      "path": "assets/botanical/BOT-004-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -236,7 +236,7 @@
     {
       "component_id": "BOT-004-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-004-03.png",
+      "path": "assets/botanical/BOT-004-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -246,7 +246,7 @@
     {
       "component_id": "BOT-004-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-004-04.png",
+      "path": "assets/botanical/BOT-004-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -256,7 +256,7 @@
     {
       "component_id": "BOT-004-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-004-05.png",
+      "path": "assets/botanical/BOT-004-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -266,7 +266,7 @@
     {
       "component_id": "BOT-004-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-004-06.png",
+      "path": "assets/botanical/BOT-004-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -276,7 +276,7 @@
     {
       "component_id": "BOT-004-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-004-07.png",
+      "path": "assets/botanical/BOT-004-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -286,7 +286,7 @@
     {
       "component_id": "BOT-004-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch01/BOT-004-08.png",
+      "path": "assets/botanical/BOT-004-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -296,7 +296,7 @@
     {
       "component_id": "BOT-005-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-005-01.png",
+      "path": "assets/botanical/BOT-005-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -306,7 +306,7 @@
     {
       "component_id": "BOT-005-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-005-02.png",
+      "path": "assets/botanical/BOT-005-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -316,7 +316,7 @@
     {
       "component_id": "BOT-005-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-005-03.png",
+      "path": "assets/botanical/BOT-005-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -326,7 +326,7 @@
     {
       "component_id": "BOT-005-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-005-04.png",
+      "path": "assets/botanical/BOT-005-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -336,7 +336,7 @@
     {
       "component_id": "BOT-005-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-005-05.png",
+      "path": "assets/botanical/BOT-005-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -346,7 +346,7 @@
     {
       "component_id": "BOT-005-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-005-06.png",
+      "path": "assets/botanical/BOT-005-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -356,7 +356,7 @@
     {
       "component_id": "BOT-005-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-005-07.png",
+      "path": "assets/botanical/BOT-005-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -366,7 +366,7 @@
     {
       "component_id": "BOT-006-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-006-01.png",
+      "path": "assets/botanical/BOT-006-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -376,7 +376,7 @@
     {
       "component_id": "BOT-006-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-006-02.png",
+      "path": "assets/botanical/BOT-006-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -386,7 +386,7 @@
     {
       "component_id": "BOT-006-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-006-03.png",
+      "path": "assets/botanical/BOT-006-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -396,7 +396,7 @@
     {
       "component_id": "BOT-006-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-006-04.png",
+      "path": "assets/botanical/BOT-006-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -406,7 +406,7 @@
     {
       "component_id": "BOT-006-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-006-05.png",
+      "path": "assets/botanical/BOT-006-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -416,7 +416,7 @@
     {
       "component_id": "BOT-006-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-006-06.png",
+      "path": "assets/botanical/BOT-006-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -426,7 +426,7 @@
     {
       "component_id": "BOT-006-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-006-07.png",
+      "path": "assets/botanical/BOT-006-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -436,7 +436,7 @@
     {
       "component_id": "BOT-006-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-006-08.png",
+      "path": "assets/botanical/BOT-006-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -446,7 +446,7 @@
     {
       "component_id": "BOT-007-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-007-01.png",
+      "path": "assets/botanical/BOT-007-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -456,7 +456,7 @@
     {
       "component_id": "BOT-007-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-007-02.png",
+      "path": "assets/botanical/BOT-007-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -466,7 +466,7 @@
     {
       "component_id": "BOT-007-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-007-03.png",
+      "path": "assets/botanical/BOT-007-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -476,7 +476,7 @@
     {
       "component_id": "BOT-007-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-007-04.png",
+      "path": "assets/botanical/BOT-007-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -486,7 +486,7 @@
     {
       "component_id": "BOT-007-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-007-05.png",
+      "path": "assets/botanical/BOT-007-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -496,7 +496,7 @@
     {
       "component_id": "BOT-007-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-007-06.png",
+      "path": "assets/botanical/BOT-007-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -506,7 +506,7 @@
     {
       "component_id": "BOT-007-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-007-07.png",
+      "path": "assets/botanical/BOT-007-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -516,7 +516,7 @@
     {
       "component_id": "BOT-007-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-007-08.png",
+      "path": "assets/botanical/BOT-007-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -526,7 +526,7 @@
     {
       "component_id": "BOT-008-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-008-01.png",
+      "path": "assets/botanical/BOT-008-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -536,7 +536,7 @@
     {
       "component_id": "BOT-008-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-008-02.png",
+      "path": "assets/botanical/BOT-008-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -546,7 +546,7 @@
     {
       "component_id": "BOT-008-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-008-03.png",
+      "path": "assets/botanical/BOT-008-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -556,7 +556,7 @@
     {
       "component_id": "BOT-008-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-008-04.png",
+      "path": "assets/botanical/BOT-008-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -566,7 +566,7 @@
     {
       "component_id": "BOT-008-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-008-05.png",
+      "path": "assets/botanical/BOT-008-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -576,7 +576,7 @@
     {
       "component_id": "BOT-008-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-008-06.png",
+      "path": "assets/botanical/BOT-008-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -586,7 +586,7 @@
     {
       "component_id": "BOT-008-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch02/BOT-008-07.png",
+      "path": "assets/botanical/BOT-008-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -596,7 +596,7 @@
     {
       "component_id": "BOT-009-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-009-01.png",
+      "path": "assets/botanical/BOT-009-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -606,7 +606,7 @@
     {
       "component_id": "BOT-009-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-009-02.png",
+      "path": "assets/botanical/BOT-009-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -616,7 +616,7 @@
     {
       "component_id": "BOT-009-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-009-03.png",
+      "path": "assets/botanical/BOT-009-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -626,7 +626,7 @@
     {
       "component_id": "BOT-009-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-009-04.png",
+      "path": "assets/botanical/BOT-009-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -636,7 +636,7 @@
     {
       "component_id": "BOT-009-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-009-05.png",
+      "path": "assets/botanical/BOT-009-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -646,7 +646,7 @@
     {
       "component_id": "BOT-009-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-009-06.png",
+      "path": "assets/botanical/BOT-009-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -656,7 +656,7 @@
     {
       "component_id": "BOT-009-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-009-07.png",
+      "path": "assets/botanical/BOT-009-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -666,7 +666,7 @@
     {
       "component_id": "BOT-010-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-010-01.png",
+      "path": "assets/botanical/BOT-010-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -676,7 +676,7 @@
     {
       "component_id": "BOT-010-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-010-02.png",
+      "path": "assets/botanical/BOT-010-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -686,7 +686,7 @@
     {
       "component_id": "BOT-010-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-010-03.png",
+      "path": "assets/botanical/BOT-010-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -696,7 +696,7 @@
     {
       "component_id": "BOT-010-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-010-04.png",
+      "path": "assets/botanical/BOT-010-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -706,7 +706,7 @@
     {
       "component_id": "BOT-010-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-010-05.png",
+      "path": "assets/botanical/BOT-010-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -716,7 +716,7 @@
     {
       "component_id": "BOT-010-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-010-06.png",
+      "path": "assets/botanical/BOT-010-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -726,7 +726,7 @@
     {
       "component_id": "BOT-010-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-010-07.png",
+      "path": "assets/botanical/BOT-010-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -736,7 +736,7 @@
     {
       "component_id": "BOT-010-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-010-08.png",
+      "path": "assets/botanical/BOT-010-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -746,7 +746,7 @@
     {
       "component_id": "BOT-011-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-011-01.png",
+      "path": "assets/botanical/BOT-011-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -756,7 +756,7 @@
     {
       "component_id": "BOT-011-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-011-02.png",
+      "path": "assets/botanical/BOT-011-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -766,7 +766,7 @@
     {
       "component_id": "BOT-011-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-011-03.png",
+      "path": "assets/botanical/BOT-011-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -776,7 +776,7 @@
     {
       "component_id": "BOT-011-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-011-04.png",
+      "path": "assets/botanical/BOT-011-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -786,7 +786,7 @@
     {
       "component_id": "BOT-011-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-011-05.png",
+      "path": "assets/botanical/BOT-011-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -796,7 +796,7 @@
     {
       "component_id": "BOT-011-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-011-06.png",
+      "path": "assets/botanical/BOT-011-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -806,7 +806,7 @@
     {
       "component_id": "BOT-011-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-011-07.png",
+      "path": "assets/botanical/BOT-011-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -816,7 +816,7 @@
     {
       "component_id": "BOT-012-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-012-01.png",
+      "path": "assets/botanical/BOT-012-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -826,7 +826,7 @@
     {
       "component_id": "BOT-012-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-012-02.png",
+      "path": "assets/botanical/BOT-012-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -836,7 +836,7 @@
     {
       "component_id": "BOT-012-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-012-03.png",
+      "path": "assets/botanical/BOT-012-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -846,7 +846,7 @@
     {
       "component_id": "BOT-012-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-012-04.png",
+      "path": "assets/botanical/BOT-012-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -856,7 +856,7 @@
     {
       "component_id": "BOT-012-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-012-05.png",
+      "path": "assets/botanical/BOT-012-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -866,7 +866,7 @@
     {
       "component_id": "BOT-012-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-012-06.png",
+      "path": "assets/botanical/BOT-012-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -876,7 +876,7 @@
     {
       "component_id": "BOT-012-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch03/BOT-012-07.png",
+      "path": "assets/botanical/BOT-012-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -886,7 +886,7 @@
     {
       "component_id": "BOT-013-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-013-01.png",
+      "path": "assets/botanical/BOT-013-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -896,7 +896,7 @@
     {
       "component_id": "BOT-013-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-013-02.png",
+      "path": "assets/botanical/BOT-013-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -906,7 +906,7 @@
     {
       "component_id": "BOT-013-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-013-03.png",
+      "path": "assets/botanical/BOT-013-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -916,7 +916,7 @@
     {
       "component_id": "BOT-013-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-013-04.png",
+      "path": "assets/botanical/BOT-013-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -926,7 +926,7 @@
     {
       "component_id": "BOT-013-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-013-05.png",
+      "path": "assets/botanical/BOT-013-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -936,7 +936,7 @@
     {
       "component_id": "BOT-013-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-013-06.png",
+      "path": "assets/botanical/BOT-013-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -946,7 +946,7 @@
     {
       "component_id": "BOT-013-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-013-07.png",
+      "path": "assets/botanical/BOT-013-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -956,7 +956,7 @@
     {
       "component_id": "BOT-013-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-013-08.png",
+      "path": "assets/botanical/BOT-013-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -966,7 +966,7 @@
     {
       "component_id": "BOT-014-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-014-01.png",
+      "path": "assets/botanical/BOT-014-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -976,7 +976,7 @@
     {
       "component_id": "BOT-014-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-014-02.png",
+      "path": "assets/botanical/BOT-014-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -986,7 +986,7 @@
     {
       "component_id": "BOT-014-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-014-03.png",
+      "path": "assets/botanical/BOT-014-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -996,7 +996,7 @@
     {
       "component_id": "BOT-014-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-014-04.png",
+      "path": "assets/botanical/BOT-014-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1006,7 +1006,7 @@
     {
       "component_id": "BOT-014-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-014-05.png",
+      "path": "assets/botanical/BOT-014-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1016,7 +1016,7 @@
     {
       "component_id": "BOT-014-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-014-06.png",
+      "path": "assets/botanical/BOT-014-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1026,7 +1026,7 @@
     {
       "component_id": "BOT-014-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-014-07.png",
+      "path": "assets/botanical/BOT-014-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1036,7 +1036,7 @@
     {
       "component_id": "BOT-014-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-014-08.png",
+      "path": "assets/botanical/BOT-014-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1046,7 +1046,7 @@
     {
       "component_id": "BOT-015-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-015-01.png",
+      "path": "assets/botanical/BOT-015-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1056,7 +1056,7 @@
     {
       "component_id": "BOT-015-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-015-02.png",
+      "path": "assets/botanical/BOT-015-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1066,7 +1066,7 @@
     {
       "component_id": "BOT-015-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-015-03.png",
+      "path": "assets/botanical/BOT-015-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1076,7 +1076,7 @@
     {
       "component_id": "BOT-015-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-015-04.png",
+      "path": "assets/botanical/BOT-015-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1086,7 +1086,7 @@
     {
       "component_id": "BOT-015-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-015-05.png",
+      "path": "assets/botanical/BOT-015-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1096,7 +1096,7 @@
     {
       "component_id": "BOT-015-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-015-06.png",
+      "path": "assets/botanical/BOT-015-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1106,7 +1106,7 @@
     {
       "component_id": "BOT-015-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-015-07.png",
+      "path": "assets/botanical/BOT-015-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1116,7 +1116,7 @@
     {
       "component_id": "BOT-015-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-015-08.png",
+      "path": "assets/botanical/BOT-015-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1126,7 +1126,7 @@
     {
       "component_id": "BOT-016-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-016-01.png",
+      "path": "assets/botanical/BOT-016-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1136,7 +1136,7 @@
     {
       "component_id": "BOT-016-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-016-02.png",
+      "path": "assets/botanical/BOT-016-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1146,7 +1146,7 @@
     {
       "component_id": "BOT-016-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-016-03.png",
+      "path": "assets/botanical/BOT-016-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1156,7 +1156,7 @@
     {
       "component_id": "BOT-016-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-016-04.png",
+      "path": "assets/botanical/BOT-016-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1166,7 +1166,7 @@
     {
       "component_id": "BOT-016-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-016-05.png",
+      "path": "assets/botanical/BOT-016-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1176,7 +1176,7 @@
     {
       "component_id": "BOT-016-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-016-06.png",
+      "path": "assets/botanical/BOT-016-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1186,7 +1186,7 @@
     {
       "component_id": "BOT-016-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-016-07.png",
+      "path": "assets/botanical/BOT-016-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1196,7 +1196,7 @@
     {
       "component_id": "BOT-016-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch04/BOT-016-08.png",
+      "path": "assets/botanical/BOT-016-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1206,7 +1206,7 @@
     {
       "component_id": "BOT-017-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-017-01.png",
+      "path": "assets/botanical/BOT-017-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1216,7 +1216,7 @@
     {
       "component_id": "BOT-017-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-017-02.png",
+      "path": "assets/botanical/BOT-017-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1226,7 +1226,7 @@
     {
       "component_id": "BOT-017-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-017-03.png",
+      "path": "assets/botanical/BOT-017-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1236,7 +1236,7 @@
     {
       "component_id": "BOT-017-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-017-04.png",
+      "path": "assets/botanical/BOT-017-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1246,7 +1246,7 @@
     {
       "component_id": "BOT-017-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-017-05.png",
+      "path": "assets/botanical/BOT-017-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1256,7 +1256,7 @@
     {
       "component_id": "BOT-017-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-017-06.png",
+      "path": "assets/botanical/BOT-017-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1266,7 +1266,7 @@
     {
       "component_id": "BOT-017-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-017-07.png",
+      "path": "assets/botanical/BOT-017-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1276,7 +1276,7 @@
     {
       "component_id": "BOT-018-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-018-01.png",
+      "path": "assets/botanical/BOT-018-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1286,7 +1286,7 @@
     {
       "component_id": "BOT-018-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-018-02.png",
+      "path": "assets/botanical/BOT-018-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1296,7 +1296,7 @@
     {
       "component_id": "BOT-018-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-018-03.png",
+      "path": "assets/botanical/BOT-018-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1306,7 +1306,7 @@
     {
       "component_id": "BOT-018-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-018-04.png",
+      "path": "assets/botanical/BOT-018-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1316,7 +1316,7 @@
     {
       "component_id": "BOT-018-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-018-05.png",
+      "path": "assets/botanical/BOT-018-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1326,7 +1326,7 @@
     {
       "component_id": "BOT-018-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-018-06.png",
+      "path": "assets/botanical/BOT-018-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1336,7 +1336,7 @@
     {
       "component_id": "BOT-018-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-018-07.png",
+      "path": "assets/botanical/BOT-018-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1346,7 +1346,7 @@
     {
       "component_id": "BOT-018-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-018-08.png",
+      "path": "assets/botanical/BOT-018-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1356,7 +1356,7 @@
     {
       "component_id": "BOT-019-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-019-01.png",
+      "path": "assets/botanical/BOT-019-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1366,7 +1366,7 @@
     {
       "component_id": "BOT-019-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-019-02.png",
+      "path": "assets/botanical/BOT-019-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1376,7 +1376,7 @@
     {
       "component_id": "BOT-019-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-019-03.png",
+      "path": "assets/botanical/BOT-019-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1386,7 +1386,7 @@
     {
       "component_id": "BOT-019-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-019-04.png",
+      "path": "assets/botanical/BOT-019-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1396,7 +1396,7 @@
     {
       "component_id": "BOT-019-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-019-05.png",
+      "path": "assets/botanical/BOT-019-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1406,7 +1406,7 @@
     {
       "component_id": "BOT-019-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-019-06.png",
+      "path": "assets/botanical/BOT-019-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1416,7 +1416,7 @@
     {
       "component_id": "BOT-019-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-019-07.png",
+      "path": "assets/botanical/BOT-019-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1426,7 +1426,7 @@
     {
       "component_id": "BOT-019-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-019-08.png",
+      "path": "assets/botanical/BOT-019-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1436,7 +1436,7 @@
     {
       "component_id": "BOT-020-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-020-01.png",
+      "path": "assets/botanical/BOT-020-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1446,7 +1446,7 @@
     {
       "component_id": "BOT-020-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-020-02.png",
+      "path": "assets/botanical/BOT-020-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1456,7 +1456,7 @@
     {
       "component_id": "BOT-020-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-020-03.png",
+      "path": "assets/botanical/BOT-020-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1466,7 +1466,7 @@
     {
       "component_id": "BOT-020-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-020-04.png",
+      "path": "assets/botanical/BOT-020-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1476,7 +1476,7 @@
     {
       "component_id": "BOT-020-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-020-05.png",
+      "path": "assets/botanical/BOT-020-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1486,7 +1486,7 @@
     {
       "component_id": "BOT-020-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-020-06.png",
+      "path": "assets/botanical/BOT-020-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1496,7 +1496,7 @@
     {
       "component_id": "BOT-020-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-020-07.png",
+      "path": "assets/botanical/BOT-020-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1506,7 +1506,7 @@
     {
       "component_id": "BOT-020-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch05/BOT-020-08.png",
+      "path": "assets/botanical/BOT-020-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1516,7 +1516,7 @@
     {
       "component_id": "BOT-021-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-021-01.png",
+      "path": "assets/botanical/BOT-021-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1526,7 +1526,7 @@
     {
       "component_id": "BOT-021-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-021-02.png",
+      "path": "assets/botanical/BOT-021-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1536,7 +1536,7 @@
     {
       "component_id": "BOT-021-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-021-03.png",
+      "path": "assets/botanical/BOT-021-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1546,7 +1546,7 @@
     {
       "component_id": "BOT-021-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-021-04.png",
+      "path": "assets/botanical/BOT-021-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1556,7 +1556,7 @@
     {
       "component_id": "BOT-021-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-021-05.png",
+      "path": "assets/botanical/BOT-021-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1566,7 +1566,7 @@
     {
       "component_id": "BOT-021-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-021-06.png",
+      "path": "assets/botanical/BOT-021-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1576,7 +1576,7 @@
     {
       "component_id": "BOT-021-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-021-07.png",
+      "path": "assets/botanical/BOT-021-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1586,7 +1586,7 @@
     {
       "component_id": "BOT-021-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-021-08.png",
+      "path": "assets/botanical/BOT-021-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1596,7 +1596,7 @@
     {
       "component_id": "BOT-022-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-022-01.png",
+      "path": "assets/botanical/BOT-022-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1606,7 +1606,7 @@
     {
       "component_id": "BOT-022-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-022-02.png",
+      "path": "assets/botanical/BOT-022-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1616,7 +1616,7 @@
     {
       "component_id": "BOT-022-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-022-03.png",
+      "path": "assets/botanical/BOT-022-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1626,7 +1626,7 @@
     {
       "component_id": "BOT-022-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-022-04.png",
+      "path": "assets/botanical/BOT-022-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1636,7 +1636,7 @@
     {
       "component_id": "BOT-022-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-022-05.png",
+      "path": "assets/botanical/BOT-022-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1646,7 +1646,7 @@
     {
       "component_id": "BOT-022-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-022-06.png",
+      "path": "assets/botanical/BOT-022-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1656,7 +1656,7 @@
     {
       "component_id": "BOT-022-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-022-07.png",
+      "path": "assets/botanical/BOT-022-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1666,7 +1666,7 @@
     {
       "component_id": "BOT-022-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-022-08.png",
+      "path": "assets/botanical/BOT-022-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1676,7 +1676,7 @@
     {
       "component_id": "BOT-023-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-023-01.png",
+      "path": "assets/botanical/BOT-023-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1686,7 +1686,7 @@
     {
       "component_id": "BOT-023-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-023-02.png",
+      "path": "assets/botanical/BOT-023-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1696,7 +1696,7 @@
     {
       "component_id": "BOT-023-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-023-03.png",
+      "path": "assets/botanical/BOT-023-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1706,7 +1706,7 @@
     {
       "component_id": "BOT-023-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-023-04.png",
+      "path": "assets/botanical/BOT-023-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1716,7 +1716,7 @@
     {
       "component_id": "BOT-023-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-023-05.png",
+      "path": "assets/botanical/BOT-023-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1726,7 +1726,7 @@
     {
       "component_id": "BOT-023-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-023-06.png",
+      "path": "assets/botanical/BOT-023-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1736,7 +1736,7 @@
     {
       "component_id": "BOT-023-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-023-07.png",
+      "path": "assets/botanical/BOT-023-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1746,7 +1746,7 @@
     {
       "component_id": "BOT-023-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-023-08.png",
+      "path": "assets/botanical/BOT-023-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1756,7 +1756,7 @@
     {
       "component_id": "BOT-024-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-024-01.png",
+      "path": "assets/botanical/BOT-024-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1766,7 +1766,7 @@
     {
       "component_id": "BOT-024-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-024-02.png",
+      "path": "assets/botanical/BOT-024-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1776,7 +1776,7 @@
     {
       "component_id": "BOT-024-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-024-03.png",
+      "path": "assets/botanical/BOT-024-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1786,7 +1786,7 @@
     {
       "component_id": "BOT-024-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-024-04.png",
+      "path": "assets/botanical/BOT-024-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1796,7 +1796,7 @@
     {
       "component_id": "BOT-024-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-024-05.png",
+      "path": "assets/botanical/BOT-024-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1806,7 +1806,7 @@
     {
       "component_id": "BOT-024-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-024-06.png",
+      "path": "assets/botanical/BOT-024-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1816,7 +1816,7 @@
     {
       "component_id": "BOT-024-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-024-07.png",
+      "path": "assets/botanical/BOT-024-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1826,7 +1826,7 @@
     {
       "component_id": "BOT-024-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch06/BOT-024-08.png",
+      "path": "assets/botanical/BOT-024-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1836,7 +1836,7 @@
     {
       "component_id": "BOT-025-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-025-01.png",
+      "path": "assets/botanical/BOT-025-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1846,7 +1846,7 @@
     {
       "component_id": "BOT-025-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-025-02.png",
+      "path": "assets/botanical/BOT-025-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1856,7 +1856,7 @@
     {
       "component_id": "BOT-025-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-025-03.png",
+      "path": "assets/botanical/BOT-025-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1866,7 +1866,7 @@
     {
       "component_id": "BOT-025-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-025-04.png",
+      "path": "assets/botanical/BOT-025-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1876,7 +1876,7 @@
     {
       "component_id": "BOT-025-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-025-05.png",
+      "path": "assets/botanical/BOT-025-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1886,7 +1886,7 @@
     {
       "component_id": "BOT-025-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-025-06.png",
+      "path": "assets/botanical/BOT-025-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1896,7 +1896,7 @@
     {
       "component_id": "BOT-025-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-025-07.png",
+      "path": "assets/botanical/BOT-025-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1906,7 +1906,7 @@
     {
       "component_id": "BOT-025-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-025-08.png",
+      "path": "assets/botanical/BOT-025-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1916,7 +1916,7 @@
     {
       "component_id": "BOT-026-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-026-01.png",
+      "path": "assets/botanical/BOT-026-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1926,7 +1926,7 @@
     {
       "component_id": "BOT-026-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-026-02.png",
+      "path": "assets/botanical/BOT-026-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1936,7 +1936,7 @@
     {
       "component_id": "BOT-026-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-026-03.png",
+      "path": "assets/botanical/BOT-026-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1946,7 +1946,7 @@
     {
       "component_id": "BOT-026-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-026-04.png",
+      "path": "assets/botanical/BOT-026-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1956,7 +1956,7 @@
     {
       "component_id": "BOT-026-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-026-05.png",
+      "path": "assets/botanical/BOT-026-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1966,7 +1966,7 @@
     {
       "component_id": "BOT-026-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-026-06.png",
+      "path": "assets/botanical/BOT-026-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1976,7 +1976,7 @@
     {
       "component_id": "BOT-026-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-026-07.png",
+      "path": "assets/botanical/BOT-026-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1986,7 +1986,7 @@
     {
       "component_id": "BOT-026-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-026-08.png",
+      "path": "assets/botanical/BOT-026-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -1996,7 +1996,7 @@
     {
       "component_id": "BOT-027-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-027-01.png",
+      "path": "assets/botanical/BOT-027-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2006,7 +2006,7 @@
     {
       "component_id": "BOT-027-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-027-02.png",
+      "path": "assets/botanical/BOT-027-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2016,7 +2016,7 @@
     {
       "component_id": "BOT-027-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-027-03.png",
+      "path": "assets/botanical/BOT-027-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2026,7 +2026,7 @@
     {
       "component_id": "BOT-027-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-027-04.png",
+      "path": "assets/botanical/BOT-027-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2036,7 +2036,7 @@
     {
       "component_id": "BOT-027-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-027-05.png",
+      "path": "assets/botanical/BOT-027-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2046,7 +2046,7 @@
     {
       "component_id": "BOT-027-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-027-06.png",
+      "path": "assets/botanical/BOT-027-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2056,7 +2056,7 @@
     {
       "component_id": "BOT-027-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-027-07.png",
+      "path": "assets/botanical/BOT-027-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2066,7 +2066,7 @@
     {
       "component_id": "BOT-027-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-027-08.png",
+      "path": "assets/botanical/BOT-027-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2076,7 +2076,7 @@
     {
       "component_id": "BOT-028-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-028-01.png",
+      "path": "assets/botanical/BOT-028-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2086,7 +2086,7 @@
     {
       "component_id": "BOT-028-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-028-02.png",
+      "path": "assets/botanical/BOT-028-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2096,7 +2096,7 @@
     {
       "component_id": "BOT-028-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-028-03.png",
+      "path": "assets/botanical/BOT-028-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2106,7 +2106,7 @@
     {
       "component_id": "BOT-028-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-028-04.png",
+      "path": "assets/botanical/BOT-028-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2116,7 +2116,7 @@
     {
       "component_id": "BOT-028-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-028-05.png",
+      "path": "assets/botanical/BOT-028-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2126,7 +2126,7 @@
     {
       "component_id": "BOT-028-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-028-06.png",
+      "path": "assets/botanical/BOT-028-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2136,7 +2136,7 @@
     {
       "component_id": "BOT-028-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-028-07.png",
+      "path": "assets/botanical/BOT-028-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2146,7 +2146,7 @@
     {
       "component_id": "BOT-028-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch07/BOT-028-08.png",
+      "path": "assets/botanical/BOT-028-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2156,7 +2156,7 @@
     {
       "component_id": "BOT-029-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-029-01.png",
+      "path": "assets/botanical/BOT-029-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2166,7 +2166,7 @@
     {
       "component_id": "BOT-029-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-029-02.png",
+      "path": "assets/botanical/BOT-029-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2176,7 +2176,7 @@
     {
       "component_id": "BOT-029-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-029-03.png",
+      "path": "assets/botanical/BOT-029-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2186,7 +2186,7 @@
     {
       "component_id": "BOT-029-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-029-04.png",
+      "path": "assets/botanical/BOT-029-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2196,7 +2196,7 @@
     {
       "component_id": "BOT-029-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-029-05.png",
+      "path": "assets/botanical/BOT-029-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2206,7 +2206,7 @@
     {
       "component_id": "BOT-029-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-029-06.png",
+      "path": "assets/botanical/BOT-029-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2216,7 +2216,7 @@
     {
       "component_id": "BOT-029-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-029-07.png",
+      "path": "assets/botanical/BOT-029-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2226,7 +2226,7 @@
     {
       "component_id": "BOT-029-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-029-08.png",
+      "path": "assets/botanical/BOT-029-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2236,7 +2236,7 @@
     {
       "component_id": "BOT-030-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-030-01.png",
+      "path": "assets/botanical/BOT-030-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2246,7 +2246,7 @@
     {
       "component_id": "BOT-030-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-030-02.png",
+      "path": "assets/botanical/BOT-030-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2256,7 +2256,7 @@
     {
       "component_id": "BOT-030-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-030-03.png",
+      "path": "assets/botanical/BOT-030-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2266,7 +2266,7 @@
     {
       "component_id": "BOT-030-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-030-04.png",
+      "path": "assets/botanical/BOT-030-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2276,7 +2276,7 @@
     {
       "component_id": "BOT-030-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-030-05.png",
+      "path": "assets/botanical/BOT-030-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2286,7 +2286,7 @@
     {
       "component_id": "BOT-030-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-030-06.png",
+      "path": "assets/botanical/BOT-030-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2296,7 +2296,7 @@
     {
       "component_id": "BOT-030-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-030-07.png",
+      "path": "assets/botanical/BOT-030-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2306,7 +2306,7 @@
     {
       "component_id": "BOT-030-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-030-08.png",
+      "path": "assets/botanical/BOT-030-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2316,7 +2316,7 @@
     {
       "component_id": "BOT-031-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-031-01.png",
+      "path": "assets/botanical/BOT-031-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2326,7 +2326,7 @@
     {
       "component_id": "BOT-031-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-031-02.png",
+      "path": "assets/botanical/BOT-031-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2336,7 +2336,7 @@
     {
       "component_id": "BOT-031-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-031-03.png",
+      "path": "assets/botanical/BOT-031-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2346,7 +2346,7 @@
     {
       "component_id": "BOT-031-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-031-04.png",
+      "path": "assets/botanical/BOT-031-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2356,7 +2356,7 @@
     {
       "component_id": "BOT-031-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-031-05.png",
+      "path": "assets/botanical/BOT-031-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2366,7 +2366,7 @@
     {
       "component_id": "BOT-031-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-031-06.png",
+      "path": "assets/botanical/BOT-031-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2376,7 +2376,7 @@
     {
       "component_id": "BOT-031-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-031-07.png",
+      "path": "assets/botanical/BOT-031-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2386,7 +2386,7 @@
     {
       "component_id": "BOT-031-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-031-08.png",
+      "path": "assets/botanical/BOT-031-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2396,7 +2396,7 @@
     {
       "component_id": "BOT-032-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-032-01.png",
+      "path": "assets/botanical/BOT-032-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2406,7 +2406,7 @@
     {
       "component_id": "BOT-032-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-032-02.png",
+      "path": "assets/botanical/BOT-032-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2416,7 +2416,7 @@
     {
       "component_id": "BOT-032-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-032-03.png",
+      "path": "assets/botanical/BOT-032-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2426,7 +2426,7 @@
     {
       "component_id": "BOT-032-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-032-04.png",
+      "path": "assets/botanical/BOT-032-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2436,7 +2436,7 @@
     {
       "component_id": "BOT-032-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-032-05.png",
+      "path": "assets/botanical/BOT-032-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2446,7 +2446,7 @@
     {
       "component_id": "BOT-032-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-032-06.png",
+      "path": "assets/botanical/BOT-032-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2456,7 +2456,7 @@
     {
       "component_id": "BOT-032-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-032-07.png",
+      "path": "assets/botanical/BOT-032-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2466,7 +2466,7 @@
     {
       "component_id": "BOT-032-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch08/BOT-032-08.png",
+      "path": "assets/botanical/BOT-032-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2476,7 +2476,7 @@
     {
       "component_id": "BOT-033-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-033-01.png",
+      "path": "assets/botanical/BOT-033-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2486,7 +2486,7 @@
     {
       "component_id": "BOT-033-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-033-02.png",
+      "path": "assets/botanical/BOT-033-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2496,7 +2496,7 @@
     {
       "component_id": "BOT-033-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-033-03.png",
+      "path": "assets/botanical/BOT-033-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2506,7 +2506,7 @@
     {
       "component_id": "BOT-033-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-033-04.png",
+      "path": "assets/botanical/BOT-033-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2516,7 +2516,7 @@
     {
       "component_id": "BOT-033-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-033-05.png",
+      "path": "assets/botanical/BOT-033-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2526,7 +2526,7 @@
     {
       "component_id": "BOT-033-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-033-06.png",
+      "path": "assets/botanical/BOT-033-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2536,7 +2536,7 @@
     {
       "component_id": "BOT-033-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-033-07.png",
+      "path": "assets/botanical/BOT-033-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2546,7 +2546,7 @@
     {
       "component_id": "BOT-033-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-033-08.png",
+      "path": "assets/botanical/BOT-033-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2556,7 +2556,7 @@
     {
       "component_id": "BOT-034-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-034-01.png",
+      "path": "assets/botanical/BOT-034-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2566,7 +2566,7 @@
     {
       "component_id": "BOT-034-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-034-02.png",
+      "path": "assets/botanical/BOT-034-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2576,7 +2576,7 @@
     {
       "component_id": "BOT-034-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-034-03.png",
+      "path": "assets/botanical/BOT-034-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2586,7 +2586,7 @@
     {
       "component_id": "BOT-034-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-034-04.png",
+      "path": "assets/botanical/BOT-034-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2596,7 +2596,7 @@
     {
       "component_id": "BOT-034-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-034-05.png",
+      "path": "assets/botanical/BOT-034-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2606,7 +2606,7 @@
     {
       "component_id": "BOT-034-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-034-06.png",
+      "path": "assets/botanical/BOT-034-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2616,7 +2616,7 @@
     {
       "component_id": "BOT-034-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-034-07.png",
+      "path": "assets/botanical/BOT-034-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2626,7 +2626,7 @@
     {
       "component_id": "BOT-034-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-034-08.png",
+      "path": "assets/botanical/BOT-034-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2636,7 +2636,7 @@
     {
       "component_id": "BOT-035-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-035-01.png",
+      "path": "assets/botanical/BOT-035-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2646,7 +2646,7 @@
     {
       "component_id": "BOT-035-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-035-02.png",
+      "path": "assets/botanical/BOT-035-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2656,7 +2656,7 @@
     {
       "component_id": "BOT-035-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-035-03.png",
+      "path": "assets/botanical/BOT-035-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2666,7 +2666,7 @@
     {
       "component_id": "BOT-035-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-035-04.png",
+      "path": "assets/botanical/BOT-035-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2676,7 +2676,7 @@
     {
       "component_id": "BOT-035-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-035-05.png",
+      "path": "assets/botanical/BOT-035-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2686,7 +2686,7 @@
     {
       "component_id": "BOT-035-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-035-06.png",
+      "path": "assets/botanical/BOT-035-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2696,7 +2696,7 @@
     {
       "component_id": "BOT-035-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-035-07.png",
+      "path": "assets/botanical/BOT-035-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2706,7 +2706,7 @@
     {
       "component_id": "BOT-035-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-035-08.png",
+      "path": "assets/botanical/BOT-035-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2716,7 +2716,7 @@
     {
       "component_id": "BOT-036-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-036-01.png",
+      "path": "assets/botanical/BOT-036-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2726,7 +2726,7 @@
     {
       "component_id": "BOT-036-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-036-02.png",
+      "path": "assets/botanical/BOT-036-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2736,7 +2736,7 @@
     {
       "component_id": "BOT-036-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-036-03.png",
+      "path": "assets/botanical/BOT-036-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2746,7 +2746,7 @@
     {
       "component_id": "BOT-036-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-036-04.png",
+      "path": "assets/botanical/BOT-036-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2756,7 +2756,7 @@
     {
       "component_id": "BOT-036-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-036-05.png",
+      "path": "assets/botanical/BOT-036-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2766,7 +2766,7 @@
     {
       "component_id": "BOT-036-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-036-06.png",
+      "path": "assets/botanical/BOT-036-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2776,7 +2776,7 @@
     {
       "component_id": "BOT-036-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-036-07.png",
+      "path": "assets/botanical/BOT-036-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2786,7 +2786,7 @@
     {
       "component_id": "BOT-036-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch09/BOT-036-08.png",
+      "path": "assets/botanical/BOT-036-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2796,7 +2796,7 @@
     {
       "component_id": "BOT-037-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-037-01.png",
+      "path": "assets/botanical/BOT-037-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2806,7 +2806,7 @@
     {
       "component_id": "BOT-037-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-037-02.png",
+      "path": "assets/botanical/BOT-037-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2816,7 +2816,7 @@
     {
       "component_id": "BOT-037-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-037-03.png",
+      "path": "assets/botanical/BOT-037-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2826,7 +2826,7 @@
     {
       "component_id": "BOT-037-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-037-04.png",
+      "path": "assets/botanical/BOT-037-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2836,7 +2836,7 @@
     {
       "component_id": "BOT-037-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-037-05.png",
+      "path": "assets/botanical/BOT-037-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2846,7 +2846,7 @@
     {
       "component_id": "BOT-037-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-037-06.png",
+      "path": "assets/botanical/BOT-037-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2856,7 +2856,7 @@
     {
       "component_id": "BOT-037-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-037-07.png",
+      "path": "assets/botanical/BOT-037-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2866,7 +2866,7 @@
     {
       "component_id": "BOT-037-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-037-08.png",
+      "path": "assets/botanical/BOT-037-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2876,7 +2876,7 @@
     {
       "component_id": "BOT-038-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-038-01.png",
+      "path": "assets/botanical/BOT-038-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2886,7 +2886,7 @@
     {
       "component_id": "BOT-038-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-038-02.png",
+      "path": "assets/botanical/BOT-038-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2896,7 +2896,7 @@
     {
       "component_id": "BOT-038-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-038-03.png",
+      "path": "assets/botanical/BOT-038-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2906,7 +2906,7 @@
     {
       "component_id": "BOT-038-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-038-04.png",
+      "path": "assets/botanical/BOT-038-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2916,7 +2916,7 @@
     {
       "component_id": "BOT-038-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-038-05.png",
+      "path": "assets/botanical/BOT-038-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2926,7 +2926,7 @@
     {
       "component_id": "BOT-038-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-038-06.png",
+      "path": "assets/botanical/BOT-038-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2936,7 +2936,7 @@
     {
       "component_id": "BOT-038-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-038-07.png",
+      "path": "assets/botanical/BOT-038-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2946,7 +2946,7 @@
     {
       "component_id": "BOT-038-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-038-08.png",
+      "path": "assets/botanical/BOT-038-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2956,7 +2956,7 @@
     {
       "component_id": "BOT-039-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-039-01.png",
+      "path": "assets/botanical/BOT-039-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2966,7 +2966,7 @@
     {
       "component_id": "BOT-039-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-039-02.png",
+      "path": "assets/botanical/BOT-039-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2976,7 +2976,7 @@
     {
       "component_id": "BOT-039-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-039-03.png",
+      "path": "assets/botanical/BOT-039-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2986,7 +2986,7 @@
     {
       "component_id": "BOT-039-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-039-04.png",
+      "path": "assets/botanical/BOT-039-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -2996,7 +2996,7 @@
     {
       "component_id": "BOT-039-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-039-05.png",
+      "path": "assets/botanical/BOT-039-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -3006,7 +3006,7 @@
     {
       "component_id": "BOT-039-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-039-06.png",
+      "path": "assets/botanical/BOT-039-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -3016,7 +3016,7 @@
     {
       "component_id": "BOT-039-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-039-07.png",
+      "path": "assets/botanical/BOT-039-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -3026,7 +3026,7 @@
     {
       "component_id": "BOT-039-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-039-08.png",
+      "path": "assets/botanical/BOT-039-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -3036,7 +3036,7 @@
     {
       "component_id": "BOT-040-01",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-040-01.png",
+      "path": "assets/botanical/BOT-040-01.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -3046,7 +3046,7 @@
     {
       "component_id": "BOT-040-02",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-040-02.png",
+      "path": "assets/botanical/BOT-040-02.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -3056,7 +3056,7 @@
     {
       "component_id": "BOT-040-03",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-040-03.png",
+      "path": "assets/botanical/BOT-040-03.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -3066,7 +3066,7 @@
     {
       "component_id": "BOT-040-04",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-040-04.png",
+      "path": "assets/botanical/BOT-040-04.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -3076,7 +3076,7 @@
     {
       "component_id": "BOT-040-05",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-040-05.png",
+      "path": "assets/botanical/BOT-040-05.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -3086,7 +3086,7 @@
     {
       "component_id": "BOT-040-06",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-040-06.png",
+      "path": "assets/botanical/BOT-040-06.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -3096,7 +3096,7 @@
     {
       "component_id": "BOT-040-07",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-040-07.png",
+      "path": "assets/botanical/BOT-040-07.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
@@ -3106,7 +3106,7 @@
     {
       "component_id": "BOT-040-08",
       "asset_family": "botanical",
-      "path": "assets/botanical/BOT-Batch10/BOT-040-08.png",
+      "path": "assets/botanical/BOT-040-08.png",
       "width_px": 256,
       "height_px": 256,
       "mode": "RGBA",
