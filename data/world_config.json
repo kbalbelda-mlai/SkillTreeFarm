@@ -1,0 +1,126 @@
+{
+  "world_layout_version": "v0.0",
+  "source_layout_version": "v3.1",
+  "world_width_px": 4865,
+  "world_height_px": 3770,
+  "world_unit_px": 128,
+  "coordinate_origin": "Top-left",
+  "slot_assignment": "Fixed",
+  "slot_id_format": "SLOT-####",
+  "source_cell": "Zoning grid cell (historical)",
+  "growth_states": {
+    "Empty": "Not started",
+    "G1": "Sapling",
+    "G2": "Singular Harvest",
+    "G3": "Bountiful Harvest"
+  },
+  "g3_minimum_proof_count": 1,
+  "interaction_target": "plot_id",
+  "individual_plant_toggle": false,
+  "camera_boundary": "Bounded",
+  "default_zoom": 1.0,
+  "default_camera_target": "home",
+  "datacamp_sync": false,
+  "rules": [
+    [
+      "World_Layout_Version",
+      "v0.0",
+      "Production baseline v0.0; frozen geometry retained from approved v3.1 preview."
+    ],
+    [
+      "World_Width_PX",
+      4865,
+      "Original world width in pixels."
+    ],
+    [
+      "World_Height_PX",
+      3770,
+      "Original world height in pixels."
+    ],
+    [
+      "World_Unit_PX",
+      128,
+      "One world unit (U) equals this many source pixels."
+    ],
+    [
+      "Coordinate_Origin",
+      "Top-left",
+      "Ground_X_U increases rightward; Ground_Y_U increases downward. Coordinates identify the fixed ground anchor."
+    ],
+    [
+      "Slot_Assignment",
+      "Fixed",
+      "Within each Plot_ID, courses sorted by Course_ID are assigned to the existing slots in Render_Index order. Do not recompute assignments after sorting or progression."
+    ],
+    [
+      "Slot_ID_Format",
+      "SLOT-####",
+      "Permanent identifier derived from Render_Index + 1 at initial assignment. Render_Index is the zero-based index of the approved world registry."
+    ],
+    [
+      "Source_Cell",
+      "Zoning grid cell",
+      "Original zoning cell reference from the frozen world registry, not an address in this workbook."
+    ],
+    [
+      "Empty",
+      "Not started",
+      "Unplanted seedbed for a course not started."
+    ],
+    [
+      "G1",
+      "Sapling",
+      "Course started; course completion certificate not yet established."
+    ],
+    [
+      "G2",
+      "Singular Harvest",
+      "Course completion certificate; no qualifying additional proof required."
+    ],
+    [
+      "G3",
+      "Bountiful Harvest",
+      "Course completion certificate plus at least one qualifying additional proof of application or achievement."
+    ],
+    [
+      "G3_Minimum_Proof_Count",
+      1,
+      "Number of qualifying non-certificate proofs required for G3. The certificate does not count as additional proof."
+    ],
+    [
+      "Interaction_Target",
+      "Plot_ID",
+      "Select the complete plot patch, not individual plants. Plot selection opens a pop-up; its contents and behavior will be designed later."
+    ],
+    [
+      "Individual_Plant_Toggle",
+      "Disabled",
+      "Plants reflect recorded progress automatically. No individual plant toggles in the production interface."
+    ],
+    [
+      "Camera_Boundary",
+      "Bounded",
+      "Future viewer implementation confines panning and zoom to world bounds, allowing intentional perimeter and centering when the full map fits."
+    ],
+    [
+      "Progress_Data",
+      "Not yet supplied",
+      "Historical Master V3 note. Actual progression is initially empty and then tracked in the live database."
+    ],
+    [
+      "Default_Zoom",
+      1.0,
+      "100% default camera zoom."
+    ],
+    [
+      "Default_Camera_Target",
+      "home",
+      "Start camera at the house."
+    ],
+    [
+      "DataCamp_Sync",
+      "Disabled",
+      "Manual course progression and links only."
+    ]
+  ]
+}

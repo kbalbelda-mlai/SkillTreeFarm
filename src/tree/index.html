@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file: data:; font-src 'self' file:; connect-src https://*.supabase.co; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SkillTreeFarm — Owner Tree Mode</title>
+<!-- Nunito license: ../../assets/fonts/OFL.txt -->
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="top">
+    <div class="brand"><h1>SkillTreeFarm</h1><span>Tree Mode · Owner</span><span id="connectionState" role="status">Signed out</span></div>
+    <div class="search"><input id="search" type="search" placeholder="Find a course…" aria-label="Find a course in any skill tree" autocomplete="off"><div id="suggestions" class="suggestions" hidden></div></div>
+  </div>
+  <div class="toolbar">
+    <div class="tree-picker"><select id="tree" aria-label="Select a skill tree"></select></div>
+    <div class="actions">
+      <button id="next" class="control next">✦ Next course</button>
+      <div class="zoom-controls" aria-label="Tree zoom"><button class="control" id="zoomOut" aria-label="Zoom out">−</button><span class="zoom-value" id="zoomValue">100%</span><button class="control" id="zoomIn" aria-label="Zoom in">+</button></div>
+      <button id="top" class="control" aria-label="Return to top of tree">↑ Top</button><button id="refreshOwner" class="control" disabled>Refresh</button><button id="logoutOwner" class="control" disabled>Sign out</button><button id="backBiome" class="control" type="button">← Biome Mode</button>
+    </div>
+  </div>
+</header>
+<div class="legend" aria-label="Course status legend">
+  <span class="key"><i class="dot"></i>Locked</span><span class="key"><i class="dot available"></i>Ready to start</span><span class="key"><i class="dot started"></i>Started</span><span class="key"><i class="dot completed"></i>Completed</span><span class="key"><i class="dot bountiful"></i>Bountiful</span><span class="key sep"><span class="external-icon">↗</span>Other tree requirement</span>
+</div>
+<section id="gate" aria-labelledby="gateTitle"><div class="login-card"><h2 id="gateTitle">Welcome back, grower</h2><p>Sign in with your enrolled SkillTreeFarm owner account. The farm’s public connection is already selected.</p><form id="loginForm">
+<label for="projectUrl">Supabase Project URL</label><input id="projectUrl" readonly type="url" placeholder="https://your-project.supabase.co" required autocomplete="off" spellcheck="false">
+<label for="publicKey">Publishable key (or legacy anon key)</label><input id="publicKey" readonly type="password" placeholder="sb_publishable_…" required autocomplete="off" spellcheck="false">
+<label for="email">Owner email</label><input id="email" type="email" required autocomplete="username">
+<label for="password">Owner account password</label><input id="password" type="password" required autocomplete="current-password">
+
+<button id="signIn" class="control next" type="submit">Sign in to Tree Mode</button><p id="gateMessage" role="status"></p>
+</form><p class="privacy-note">Use the email and password of the Auth user enrolled during T6B, not your Supabase dashboard password. Session and private records are not saved by this viewer.</p></div></section>
+<main id="viewport" hidden tabindex="0" aria-label="Skill tree graph"><div id="sizer"><div id="board"></div></div></main>
+<div id="toast" role="status" hidden></div>
+<dialog id="courseDialog" aria-labelledby="modalTitle"><div class="modal-header"><div class="modal-logo"><img id="modalIcon" alt=""></div><div><h2 id="modalTitle"></h2><p id="modalSubtitle"></p></div><button class="close" id="close" aria-label="Close course">×</button></div><div class="modal-body" id="modalBody"></div></dialog>
+<script src="../../data/tree-layout-identity.js"></script>
+<script src="../shared/technology-icons.js"></script>
+<script src="runtime.js"></script>
+</body></html>

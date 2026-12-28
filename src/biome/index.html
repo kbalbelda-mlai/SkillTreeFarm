@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SkillTreeFarm – Live Biome v0.0</title>
+<!-- Nunito license: ../../assets/fonts/OFL.txt -->
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+ <div class="top"><div class="brand"><h1>SkillTreeFarm</h1><span class="sub">Biome Mode</span></div>
+ <div class="group live-controls"><button id="aboutButton" type="button" aria-label="About SkillTreeFarm" title="About SkillTreeFarm">?</button><select id="plotJump" disabled aria-label="Find and open a plot"><option value="">Find a plot…</option></select><span id="connectionStatus" role="status">Not connected</span><button id="refreshLive" disabled aria-label="Refresh live progression">Refresh</button><button id="connectButton" aria-label="Database connection settings">Connect</button><button id="ownerEntry" disabled type="button">Owner access</button><button id="ownerExit" type="button" hidden>Sign out</button></div></div>
+</header>
+<main id="viewport" aria-label="SkillTreeFarm landscape. In Click mode select a plot. In Pan mode drag the map; pinch or use zoom controls.">
+ <img id="world" alt="Approved SkillTreeFarm world"><canvas id="motion" aria-hidden="true"></canvas>
+ <div id="loading" role="status">Loading SkillTreeFarm…</div>
+ <nav class="map-controls" aria-label="World navigation">
+ <button id="home" aria-label="Return home at 100 percent">⌂ Home</button>
+ <div class="mode-switch" aria-label="Interaction mode">
+  <button id="modeClick" aria-label="Click mode: select plots" aria-pressed="true"><span aria-hidden="true" class="cursor-symbol">↖</span> <span>Click</span></button>
+  <button id="modePan" aria-label="Pan mode: drag the world" aria-pressed="false"><span aria-hidden="true" class="hand-symbol">✋</span> <span>Pan</span></button>
+ </div>
+ <button id="zout" aria-label="Zoom out">−</button><span id="zoomValue">100%</span><button id="zin" aria-label="Zoom in">+</button>
+</nav>
+</main>
+<dialog id="plotDialog" aria-labelledby="plotTitle">
+ <div class="modal-layout">
+ <div class="modal-top"><button id="closePlot" aria-label="Exit plot" autofocus>×</button>
+ <div class="title-row"><img id="cropIcon" alt=""><h2 id="plotTitle"></h2></div>
+ <p id="plotDescription"></p>
+ </div>
+ <div class="modal-body"><h3 class="discoveries-heading">Discoveries</h3><div id="badgeGrid"></div><div id="badgeNotice" role="status" hidden></div></div>
+ </div>
+</dialog>
+<dialog id="aboutDialog" aria-labelledby="aboutTitle">
+ <div class="modal-layout">
+  <div class="modal-top about-head"><h2 id="aboutTitle">About SkillTreeFarm</h2><button id="closeAbout" aria-label="Close About" autofocus>×</button></div>
+  <div class="modal-body about-copy" id="aboutBody">
+   <p class="about-opening">Every skill begins with a seed. With patience, curiosity, and proper cultivation, even the smallest seeds of knowledge can eventually bear fruit.</p>
+   <p>Rather than simply listing certificates and accomplishments from my self-directed learning journey, which are already available in my professional portfolio, I wanted to present them in a more vibrant, meaningful, and interactive way.</p>
+   <p>Inspired by the cozy worlds of Animal Crossing, Harvest Moon, and Stardew Valley, <strong>SkillTreeFarm</strong> brings the charm of farming simulation games into a personalized learning management and visualization system, particularly for my DataCamp learning journey.</p>
+   <p>Each plot represents a distinct area of knowledge, while its designated crop gives that area its own botanical identity. Every individual plant represents a course, growing alongside my understanding, experience, and practical application of what I have learned.</p>
+   <p>As I explore new subjects, develop existing strengths, and put knowledge into practice, the landscape gradually comes to life. The farm becomes a living reflection of my learning journey, not merely a collection of accomplishments, but a garden of continuously cultivated knowledge.</p>
+   <section class="about-guide" aria-labelledby="guideTitle">
+    <h3 id="guideTitle">How to explore the farm</h3>
+    <ul>
+     <li>Choose <strong>Pan</strong> and drag to explore the landscape. Use the + and − buttons or pinch to zoom.</li>
+     <li>Choose <strong>Click</strong> and select a plot, or use <strong>Find a Plot</strong> to jump directly to one.</li>
+     <li>Click the course icons in a plot’s discovery window to open available certificates.</li>
+     <li>Choose <strong>Home</strong> to return to the farmhouse.</li>
+    </ul>
+   </section>
+   <p class="about-closing"><strong>There is always something new to learn, and always something new to grow. 🌱</strong></p>
+  </div>
+ </div>
+</dialog>
+<dialog id="connectDialog" aria-labelledby="connectTitle">
+<div class="modal-layout"><div class="modal-top"><button id="closeConnect" aria-label="Close connection settings">×</button><h2 id="connectTitle">Connect your farm</h2><p>Connect to your SkillTreeFarm Supabase project using its public API key.</p></div>
+<form id="connectForm" class="modal-body"><label for="projectUrl">Project URL</label><input id="projectUrl" type="url" placeholder="https://your-project.supabase.co" required autocomplete="off" spellcheck="false"><label for="publicKey">Publishable key (or legacy anon key)</label><input id="publicKey" type="password" required placeholder="sb_publishable_…" autocomplete="off" spellcheck="false"><p class="connection-help">Never enter a database password, secret key or service-role key. This viewer only reads public Biome data.</p><label class="remember-label"><input id="rememberConnection" type="checkbox" checked> Remember this public connection in this browser</label><div id="connectError" role="alert" hidden></div><button id="submitConnect" type="submit">Connect to SkillTreeFarm</button></form></div></dialog>
+<script src="../../config/public-config.js"></script>
+<script src="../../data/world-render-data.js"></script>
+<script src="../../data/biome-plots.js"></script>
+<script src="../shared/technology-icons.js"></script>
+<script src="runtime.js"></script></body></html>

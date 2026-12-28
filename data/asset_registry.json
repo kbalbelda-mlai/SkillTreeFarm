@@ -1,0 +1,4307 @@
+{
+  "schema_version": "v0.0",
+  "normalized_component_count": 389,
+  "technology_icon_count": 41,
+  "components": [
+    {
+      "component_id": "BOT-001-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-001-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "74ffb7e349e51009bdad7fb9df5ae06af9c1f69e6d67c767db3d20ed4c14bc60"
+    },
+    {
+      "component_id": "BOT-001-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-001-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "1354c7700b25e0d62989bc757a20e32d46f5c6214fe8cea8d3d0b419f05bc774"
+    },
+    {
+      "component_id": "BOT-001-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-001-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "073f5e73408e679be2d3239d72ae582fab8d6aa3a6cf5dddb3fcd97d0552fd13"
+    },
+    {
+      "component_id": "BOT-001-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-001-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "cab64ec23b710509de9a1b03461452165ca9b3226128334e3b454224ab00c9aa"
+    },
+    {
+      "component_id": "BOT-001-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-001-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "7ee1d43c353e17bcd3f0592076a4350ef66c049a251a490720efc9219c89ae77"
+    },
+    {
+      "component_id": "BOT-001-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-001-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "b0b94ceee5cdb2739b2cec66844f9fa8920f5f978b355418e9dde8c8568aaf4a"
+    },
+    {
+      "component_id": "BOT-001-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-001-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "b67af839635ccc79a1b8f337128ad27c1e422774ce3af10e98b842cadd82af48"
+    },
+    {
+      "component_id": "BOT-002-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-002-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "149617dcd763a02da509adde959fd41300490e879560cb740998ca9f17d49481"
+    },
+    {
+      "component_id": "BOT-002-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-002-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "7caa8de922db8eab5c97c98ac9097fb6aac40c8cc0a05d050c8b5004a9fcc7d9"
+    },
+    {
+      "component_id": "BOT-002-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-002-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "b98945e4394f7a438bc3c18160687221635ea9b7baac8fa2b61ce8fbb37593b2"
+    },
+    {
+      "component_id": "BOT-002-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-002-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "d089cbc238a37233f331944023871e3bba04478710899232ddf4481d8269b505"
+    },
+    {
+      "component_id": "BOT-002-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-002-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "a1c07e3365fe86370e4841e2ccf6dbd86fcaa290c01bba7ed2e98bfe73db07fc"
+    },
+    {
+      "component_id": "BOT-002-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-002-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "06a960cd56f68657fca57d36eab9cb3f0605d1653a722c2d8c8a200f90445d76"
+    },
+    {
+      "component_id": "BOT-002-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-002-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "da6bad31b2ab4471d3ad1c54dd5d5e5c2cd6c37cc78704afd02f170c89411574"
+    },
+    {
+      "component_id": "BOT-003-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-003-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "18a3008a42e2e767ec6bd7cf3482ddfc7155671ba886c01750946d8980a19170"
+    },
+    {
+      "component_id": "BOT-003-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-003-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "64bf919ffd9ff3ea1c157beb514da4e8368742c8ad98332823aee7201ca533c3"
+    },
+    {
+      "component_id": "BOT-003-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-003-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "cea1efa0fa0662c822d35f9f5a0bb325e37a1e60b61c51c5d2c487d3a2a5acd2"
+    },
+    {
+      "component_id": "BOT-003-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-003-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "50350f148d0cda2388ce9ed3e4827708afb9f17273717caad6432453b116c511"
+    },
+    {
+      "component_id": "BOT-003-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-003-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "fe1e47036170e7a66875ac48a10630742e439be620d5e4661098942774159f83"
+    },
+    {
+      "component_id": "BOT-003-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-003-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "916a5f43bafa0ec7766e472ba125cc2bddcf3e6f1167c6f3c4fbaa3e72121a45"
+    },
+    {
+      "component_id": "BOT-003-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-003-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "722940904b584ee9782156a327e0ecf316760c96ef700652ec9d4a173213e03f"
+    },
+    {
+      "component_id": "BOT-004-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-004-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "7a81700016b80b586ff99fc938f0dfc91f735ca0533647085121316d49e70d1b"
+    },
+    {
+      "component_id": "BOT-004-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-004-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "5ffbc7c19266f7e0fe3336c0650a5d62d86d5abc57015a759da89874fe88ea81"
+    },
+    {
+      "component_id": "BOT-004-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-004-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "031f148e7d34247f039151a73207362bd5abcb5e07e6cf3e1645ad7cf7c4ab1f"
+    },
+    {
+      "component_id": "BOT-004-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-004-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "99605dab8992991e57969e951104c37fc23062ba0b406de7fa7630045801c001"
+    },
+    {
+      "component_id": "BOT-004-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-004-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "8ab4381c8d49305ae4145b7f5b6ce57580b92250fc8a7b338e80ab800e4e5257"
+    },
+    {
+      "component_id": "BOT-004-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-004-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "eab58211941ba361a135b81206b6d432b3c8ae87ecf9d348f03b3860fc0ba39d"
+    },
+    {
+      "component_id": "BOT-004-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-004-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "e3edb47ad0a1e5fd74dd7dbef07d8f11cf0d5cae8b38da899876b2b715893ffb"
+    },
+    {
+      "component_id": "BOT-004-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch01/BOT-004-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "f2097db9648ee425b79c86c357a64e11ef03f28cf8628c1ba43810c6f7635a1c"
+    },
+    {
+      "component_id": "BOT-005-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-005-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "78eafe975a170a7c09f831a394bda72986582f272f3e689c05ffcddca5d25a54"
+    },
+    {
+      "component_id": "BOT-005-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-005-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "b36fad477efc3beb5361c157af1a24ab40c4dcd6dd3fa2ccbb3871cf84ef330c"
+    },
+    {
+      "component_id": "BOT-005-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-005-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "74cc812ae221f61f1211a24e519ab0c51f6e1d2c68dbebb198e8afd5c4f76424"
+    },
+    {
+      "component_id": "BOT-005-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-005-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "78cf35719e948c5e1b12213e9163b52209e8693da4f04713a1df1b01ee5a9036"
+    },
+    {
+      "component_id": "BOT-005-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-005-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "ede6e59fc7ad8b5a6d4a7400b6783006e2ee6d540e1c7671276386c4e5595f21"
+    },
+    {
+      "component_id": "BOT-005-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-005-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "bd2aee0e3ff2d80dafebc9603a15c1f23fce68123d4c7ae53dc88bf7622cd2b7"
+    },
+    {
+      "component_id": "BOT-005-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-005-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "1881d681473033882b03c49722aeabb3c269b4aebd0b937fe6b7d3468bc4924d"
+    },
+    {
+      "component_id": "BOT-006-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-006-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "cc0324cf322a861bac08fef007229394e56362a7094d5df1fc6b878e4514a9f8"
+    },
+    {
+      "component_id": "BOT-006-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-006-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "553feaa67c2f5b70cc06b6f435e3d808524dfc15328d70325e368e77b8aef90c"
+    },
+    {
+      "component_id": "BOT-006-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-006-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "b1926b555beba19cda3544e8e5f65647bc606d335800f314d4ee05c6314f7bad"
+    },
+    {
+      "component_id": "BOT-006-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-006-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "26c6f1e895c6046224ee68a12d0e90507eaaf1ef47649bb81a2712f73ef6699b"
+    },
+    {
+      "component_id": "BOT-006-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-006-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "a3feae28b96ecfbea3a10682350c6385b2da4749308e55bce3d9bdd0c4ed3472"
+    },
+    {
+      "component_id": "BOT-006-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-006-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "f234a416cf38028e5af95bce66be3e59bffdb0d949a90073e8598b13d35a3009"
+    },
+    {
+      "component_id": "BOT-006-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-006-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "4ff94c2c6ac8b8e5799c77d7e12714c7d756cfcba430a8bea25579e1d29d2725"
+    },
+    {
+      "component_id": "BOT-006-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-006-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "8ba4ea440d30a9076fb8986fdfb082f3df87fb0e20a1ff46034fe6c2f15da912"
+    },
+    {
+      "component_id": "BOT-007-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-007-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "90bdf4d1fdf25dd19f26aa3712efa3b3ef15f370f725e3bce47d071d483918f5"
+    },
+    {
+      "component_id": "BOT-007-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-007-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "12ffd5e04a92d341716cadf9dced49b51db36aefeed16c58318cc27b02e6ac55"
+    },
+    {
+      "component_id": "BOT-007-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-007-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "72328e12db6be064b38f0a6930189c2e70699d1ac761bb606234dde0813aa194"
+    },
+    {
+      "component_id": "BOT-007-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-007-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "38a554aa4ee54ab618328ccd61135e38754abd399ee926f8cbbe295953014f10"
+    },
+    {
+      "component_id": "BOT-007-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-007-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "77b4cd9a4fd522dfcaef07bb3922da46f8a219df3dd2e96fd2437c645870053c"
+    },
+    {
+      "component_id": "BOT-007-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-007-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "6ed4a98ec3ff4ef86c365b7417f1a4a4e81f42b9ab7db053193bcff0e6ac18e5"
+    },
+    {
+      "component_id": "BOT-007-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-007-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "c6e691483c3142fbf0531e5d2171c90070a10ad9dab2e995108cee7241e8fc62"
+    },
+    {
+      "component_id": "BOT-007-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-007-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "4e114d86b5515cac925e1d1b605000a751755d8fa70c5c5a81622f5907221413"
+    },
+    {
+      "component_id": "BOT-008-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-008-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "8b34989743d35cc3dc9814b81e470fd4b63756acf91620634e7b64b70c362fe7"
+    },
+    {
+      "component_id": "BOT-008-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-008-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "b0eb53dba47e0b67d566b70c1c35c37fe3b4f22e00272eccc2b543257bb59cc1"
+    },
+    {
+      "component_id": "BOT-008-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-008-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "5a4655c0e2954f70bf6535689b76b284f1cce64ea455c99f11a9451509ee38c3"
+    },
+    {
+      "component_id": "BOT-008-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-008-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "0784024a4bbf50b45f5a431b01af13be1e5fedb6bc2fde795507a2745d7a2320"
+    },
+    {
+      "component_id": "BOT-008-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-008-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "80eef7909b52f6c54ad6618b9b28f4714c70f54e9e00976be179d3999e9dfbf7"
+    },
+    {
+      "component_id": "BOT-008-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-008-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "1d7d7360fa2c7d36f912bfb95d933c1b91b14f47ae29fa4c0f35a68256a1b31e"
+    },
+    {
+      "component_id": "BOT-008-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch02/BOT-008-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "ba5540264c9ff5ebd4a25832ac2d6dea25b3608f2596340658d4f9b24e56d003"
+    },
+    {
+      "component_id": "BOT-009-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-009-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "bf97588d5814942b265dbf74a7ad4f082327ab195da42917aa8b5588e73d7ffb"
+    },
+    {
+      "component_id": "BOT-009-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-009-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "e8c7e96b8acb1d92e86a8b5aa4c8d345b419add0305375bd027f2820857fafd2"
+    },
+    {
+      "component_id": "BOT-009-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-009-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "a9cf988c38fd4537436e302e710b69fb2abd24ad05b03595168615d43f19f61e"
+    },
+    {
+      "component_id": "BOT-009-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-009-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "b6d61656960419a5f8e0c40c5788cea6afc9a2d6f990dd1782dc76fcef77c4f4"
+    },
+    {
+      "component_id": "BOT-009-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-009-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "3388e4a0abdf4ea933183886ec273b261441d70a1626486b08b408edc64ef44f"
+    },
+    {
+      "component_id": "BOT-009-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-009-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "fcdc873fba9ce5d5d2ff5dbb46ba52b268579b27cacea741b390d1b1be27d333"
+    },
+    {
+      "component_id": "BOT-009-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-009-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "94b45588e7dad9779717f6ad09d00deb76fbc2dd45cc237284ff9778f4746898"
+    },
+    {
+      "component_id": "BOT-010-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-010-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "95c9157d936cd0aa457d32911c2554e575f68bf5ff4d4c25172a5eaba0ac7db4"
+    },
+    {
+      "component_id": "BOT-010-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-010-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "22146810b3aeb3cac97fc873f55c15e11e8d84be0e4cdfe71c867bf458fd1e43"
+    },
+    {
+      "component_id": "BOT-010-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-010-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "192b884943b10e678e4acf43716c5f07bd606b257617ec54c22df6fdc105e99f"
+    },
+    {
+      "component_id": "BOT-010-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-010-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "a49030d4f222a583682cb3619b10e40aae762f04a0a0b0f4f969fb50a8ea0185"
+    },
+    {
+      "component_id": "BOT-010-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-010-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "02635d27a14e089154b6a0e10abc5579c6983bdb62dfdc2e526613adbcce1315"
+    },
+    {
+      "component_id": "BOT-010-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-010-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "a27a19edfa8bfb3d69a5070639f8659407d0d1127df7f30c4a8447712c1a7dba"
+    },
+    {
+      "component_id": "BOT-010-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-010-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "688275c2ae75c984461baaf4058cf252017ea7ac80fe8ffbec6614a0528b45dc"
+    },
+    {
+      "component_id": "BOT-010-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-010-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "135722db765bf6f7c2577091f87f6ec2e1c06480caf87dd291ea0e3e610c53aa"
+    },
+    {
+      "component_id": "BOT-011-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-011-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "fcf117e0aca3f2573d2eebc20bc66225f2bb521f2c595092874fce0826cde3df"
+    },
+    {
+      "component_id": "BOT-011-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-011-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "7a115fe07e455c0a5ad4cbbfc3d9d15013d908cdc26366b33a33a0ba680fa917"
+    },
+    {
+      "component_id": "BOT-011-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-011-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "a5371a89066dafd13f6895b329ae3f553f304a1e4e0c793e905d5071284eaba0"
+    },
+    {
+      "component_id": "BOT-011-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-011-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "eb41a10cb716517ae312ced5c07ceaf8e569a473d4d332a43ad976604239bd82"
+    },
+    {
+      "component_id": "BOT-011-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-011-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "bbbef4d8a56803827f9a95b3b3ad7e474f76390d3be7986f65e91d6b8d9b6fa4"
+    },
+    {
+      "component_id": "BOT-011-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-011-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "1c0a24e85f3b2855b455c51381532f949a1383c3fbf9f9bbe566b3fc28a3e0d2"
+    },
+    {
+      "component_id": "BOT-011-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-011-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "dc80289fa113f706dc078c6715bbc0aa7fce69bedbb27e501d6e50d711ef4b44"
+    },
+    {
+      "component_id": "BOT-012-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-012-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "28a1f8f798cc87f60315ca40a6fbbab44f75256559abbf7b16fbd80fb1b125df"
+    },
+    {
+      "component_id": "BOT-012-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-012-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "88818a8c112a0ab7d5d08b087fd81cbd31cc78ed6b5d6336c4b8842b1c64bc15"
+    },
+    {
+      "component_id": "BOT-012-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-012-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "18fc3589b753c23f39b5945ba181e89b28a32798fa80cae5209b28d3ac1a463c"
+    },
+    {
+      "component_id": "BOT-012-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-012-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "2ccd7db114dcd2c678746ad9eb68db68b37badca4b67f174aaea202c7cef72fa"
+    },
+    {
+      "component_id": "BOT-012-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-012-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "930fc8515ab85cc27e13ee69a34807a707de3ba5c203b29e3312208e24940b38"
+    },
+    {
+      "component_id": "BOT-012-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-012-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "390b7bc03f8a951c6a4413335bc1b52033b19167b385b4c38497eea0b4545ec5"
+    },
+    {
+      "component_id": "BOT-012-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch03/BOT-012-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "da2a2f19856f87eccc9b771b702a290d2b7efdafee2f3c38ff8555c727e4be1e"
+    },
+    {
+      "component_id": "BOT-013-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-013-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "38c6cbc10ad8204cf8a8c12329f38d1aa48c760b169f8f2e901176aa3daa278f"
+    },
+    {
+      "component_id": "BOT-013-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-013-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "df183a75cfe5f4502b09e39079c718e956f9bb58042ebebcd7403e871e4f18a2"
+    },
+    {
+      "component_id": "BOT-013-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-013-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "6b110e295b9b387a85f85962bc54767beab2f22d81371518a2fabce67e7af413"
+    },
+    {
+      "component_id": "BOT-013-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-013-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "2a122a58ee0a26157d7dbf6a3427ce653b7647f2d0ebe09a7b9971e9e2c782b5"
+    },
+    {
+      "component_id": "BOT-013-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-013-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "8b07abb2a60f7ec3d1f5fe5575d7318b368087d99c145ffdb7753a7d7e901a37"
+    },
+    {
+      "component_id": "BOT-013-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-013-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "b598242dceb258976ef8bf9f7a1406159fab89902c99a1d00459c709b207d650"
+    },
+    {
+      "component_id": "BOT-013-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-013-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "1e67d1332e1a9b4d8569eeb6e6102ae59afa3b493dba51f6a7c6eeeaf3441774"
+    },
+    {
+      "component_id": "BOT-013-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-013-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "a01e4638c3669ea85fc705e27654d5b9f15ba7b31ab6b2f9e3cb0dab1b9627f5"
+    },
+    {
+      "component_id": "BOT-014-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-014-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "d7f00ba6ca19dc72a3ca41a5df8413e57a9de25f9f88d589e105c73b9105d309"
+    },
+    {
+      "component_id": "BOT-014-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-014-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "5e8d1166933aed662d1727046dc5ea28ab50ac8e9db32be6d0e9e55ce5d3eb04"
+    },
+    {
+      "component_id": "BOT-014-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-014-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "81e7c3667bded922d3a62b6d10b11ae368c5dbad77903e226423b2f600b09d09"
+    },
+    {
+      "component_id": "BOT-014-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-014-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "f8956865da1f0caf07ddf968786677f395d2e4da6b55260b7b51236f65b40911"
+    },
+    {
+      "component_id": "BOT-014-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-014-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "af7d1749c0dd5205b4bcf3a7ebe8b7f64a72f1819ce524c76eb317b351ae0d71"
+    },
+    {
+      "component_id": "BOT-014-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-014-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "277b1c1121b685cfe3235b928847cec432fc9d4606dbeb1ff1d753b1d39c90dd"
+    },
+    {
+      "component_id": "BOT-014-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-014-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "b89707afe765ae8b88d1a8b6e494d26905cbdcfbc0c86e2261e2295eee86b727"
+    },
+    {
+      "component_id": "BOT-014-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-014-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "03f7a4f230b7a03db243e61723181e867215c710f5ab43fbaeea65e951304e8a"
+    },
+    {
+      "component_id": "BOT-015-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-015-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "54149c2bcdef64f58dd2c0e54abbf269ef49b8ed1c349aa50590f66494ca6f7b"
+    },
+    {
+      "component_id": "BOT-015-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-015-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "ef87a85401d7f9dbaaa479becccffa089d964712dc9f487f6306da8d6f0e0cff"
+    },
+    {
+      "component_id": "BOT-015-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-015-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "e9712920128a0bed00f2384a1c95adde99a6b5937df3b8a1cdfe5093c08919d7"
+    },
+    {
+      "component_id": "BOT-015-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-015-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "ac63c6c51d57a806e3956649720521dee7b2b1932aacecc788440d4708eee326"
+    },
+    {
+      "component_id": "BOT-015-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-015-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "051f5cce8687c8bdf7314d33cdfe7c9086ce81059ec7b175dced8ec45bac39fe"
+    },
+    {
+      "component_id": "BOT-015-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-015-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "6286a9ee036bc086c8fa8601a2f3b9e257c28bca1741469211920f7f0e5a467f"
+    },
+    {
+      "component_id": "BOT-015-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-015-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "31e1009ad78795d826a51ee97ea89eb92445cbf8277b1e86e847e6328375495a"
+    },
+    {
+      "component_id": "BOT-015-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-015-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "09e947a97db947ef1b17898c168123d8236e3a0809bbcb6557d362f7e19cf86d"
+    },
+    {
+      "component_id": "BOT-016-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-016-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "c0ba888d061abdb6224b426e4c7884144f3860b8ec089ecf67ab5b757368f16c"
+    },
+    {
+      "component_id": "BOT-016-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-016-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "dba3958ccb004014fc6d985d1eb43f49435edba6a59ba79a58ed672743f3af41"
+    },
+    {
+      "component_id": "BOT-016-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-016-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "0b58b1fbe6c905dddacb062bf8dc706c593a42929a49307256e25c72db8ce7f7"
+    },
+    {
+      "component_id": "BOT-016-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-016-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "76038f01187280d4d70712af3c65d585818858ee6273ea9d668567ac0e8ec29f"
+    },
+    {
+      "component_id": "BOT-016-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-016-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "729568e1ac9e7e659e551958160a1665cddbbc459522eae8b2c9f0b928f34291"
+    },
+    {
+      "component_id": "BOT-016-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-016-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "b3152eaadc3bdd6a826ac2e4019714b299bd4c8768ed204b83598863a8ff592b"
+    },
+    {
+      "component_id": "BOT-016-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-016-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "9b1dc9a5ed444d6d8d4099f3a18870c54e8d294d33ace1d69274299753d2d478"
+    },
+    {
+      "component_id": "BOT-016-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch04/BOT-016-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "cf7d64f481a7bf7b43018fa69bafee0b07032e0ae060eb8ea06d8caf69087d92"
+    },
+    {
+      "component_id": "BOT-017-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-017-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "a963e61e562b565411a94a9bfafbed54d736e17e06e02cbd10a7fb39796dc635"
+    },
+    {
+      "component_id": "BOT-017-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-017-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "a192114ad99f29ca5f987aeec0726efe9b3a7481143e005c23565ea1900d3248"
+    },
+    {
+      "component_id": "BOT-017-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-017-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "db9752b4bb7c2d97206b98c202d3d15a164de7369db791a93d85866f31f95332"
+    },
+    {
+      "component_id": "BOT-017-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-017-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "50bf12c4df48425047301c819b02b27b00f89bccf23ec8b0ca2d0c22eb02ba24"
+    },
+    {
+      "component_id": "BOT-017-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-017-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "3ed8e9dc8ae778b278677c0967df01f42c8ffd9d3e10b37a64cbfee85240a48a"
+    },
+    {
+      "component_id": "BOT-017-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-017-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "339443755b147404e2f0f36148df9d9ef68f2932a2d6189bcd5890c396552736"
+    },
+    {
+      "component_id": "BOT-017-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-017-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "93b9ce321ffbd5ff9c9f65c61d52a42e5ccbf58e1547befb783b902e4f4236bd"
+    },
+    {
+      "component_id": "BOT-018-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-018-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "822bd493f0f37ba226598aa8b9aeac569e1dde608ab10dab5af727bd3689baec"
+    },
+    {
+      "component_id": "BOT-018-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-018-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "d2ef55aa770733b82271f366fef3852eba48f461af79ee034ceb160e65bd1397"
+    },
+    {
+      "component_id": "BOT-018-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-018-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "40ce811f945cd5ba8951088ef0d9f11fe577f50512652cd963be846091c32bc5"
+    },
+    {
+      "component_id": "BOT-018-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-018-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "e37fc2328e60ca817c25f7c6420982594895cfc755c2fa9b961933f4795a8be5"
+    },
+    {
+      "component_id": "BOT-018-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-018-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "6af0cb91d462141ef1f18477b77bc00c4f2a889164923ff3aa5a1e2af339ffaa"
+    },
+    {
+      "component_id": "BOT-018-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-018-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "b6b451043fcda8191e5ed8c08ede212d068b94545a2d024967d8960430cfd81f"
+    },
+    {
+      "component_id": "BOT-018-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-018-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "77eb45eb79daf4c58dbb345f7c661a444bfacc905b719c918eb4919e275c119a"
+    },
+    {
+      "component_id": "BOT-018-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-018-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "5c8fb6352e1fb03ddd5ef3b9f35551768216bedba4106f6fb13e11727d0c5f73"
+    },
+    {
+      "component_id": "BOT-019-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-019-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "89808f734d3541068459fc2fac98d7fd156e3a869c88f5c556eb09dfef4fd74d"
+    },
+    {
+      "component_id": "BOT-019-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-019-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "d5a29e863c67573f12425ccd813f6954f8f5b98e066b416d865d0204b1218a1c"
+    },
+    {
+      "component_id": "BOT-019-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-019-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "db58504d3da969f22e17724ed29f0765c59d7fc10de5634399b97b26cdafef86"
+    },
+    {
+      "component_id": "BOT-019-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-019-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "4a50232ef1dcbbcc22deda868e020ccbbad26b0c9489eb26794177c016bcb159"
+    },
+    {
+      "component_id": "BOT-019-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-019-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "55e799975d1ca9ab5f3140178fe54421f162da9c05931d3f13d190248f215cd7"
+    },
+    {
+      "component_id": "BOT-019-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-019-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "b5bf6c30fa4cd595e47f26fc5d880fd6dfd165f9abacd91e12417a9c8dea66dd"
+    },
+    {
+      "component_id": "BOT-019-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-019-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "0cda54ff39423c5bef660fde40527647e7c48234e4d44916a5f6c504d12caa44"
+    },
+    {
+      "component_id": "BOT-019-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-019-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "4d47fa3b86555eb11c7532ba805a9633ec43924df74954a9c8049120a83e9c41"
+    },
+    {
+      "component_id": "BOT-020-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-020-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "e37f05e275b9f89a5163ae0b4d7d01b0e4ed445470810403f8fd5705e57f697c"
+    },
+    {
+      "component_id": "BOT-020-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-020-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "aaaef246e9a4a7a5972c114c05645fafa63823e23fc82607fa5a29fc468067ec"
+    },
+    {
+      "component_id": "BOT-020-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-020-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "8ec16301aca1d18219d27394350166a76d3193866f59bf1611bca32da72488ab"
+    },
+    {
+      "component_id": "BOT-020-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-020-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "16f9d4fe0bf495e181c22328abb6afc30244b8333ebbcd7500597e78a8d77f1b"
+    },
+    {
+      "component_id": "BOT-020-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-020-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "4c48b5c2de6161ff544fdd87b87c69c79d2eb302db70de489cd88c6529464488"
+    },
+    {
+      "component_id": "BOT-020-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-020-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "1eeb4af3dbd30b6a93246998414c022bd09452032612e10de7b5aad83366a031"
+    },
+    {
+      "component_id": "BOT-020-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-020-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "58f5951a69ffd63ff5526c5cc317d28c3a519cfe3dd3c695f43c81bb9080b2f8"
+    },
+    {
+      "component_id": "BOT-020-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch05/BOT-020-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "aab0d6886587419cef686800b5a30d1d0a40108162c1285c2bc2fb228812a465"
+    },
+    {
+      "component_id": "BOT-021-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-021-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "99f8631d8d0f5997db06e8f047802a94d38922010e10fbc6703fe077c307be1d"
+    },
+    {
+      "component_id": "BOT-021-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-021-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "b4e2aa59d247f4db9911aa4ce7b7808cc1b63fecd775da921665bccc01f0c722"
+    },
+    {
+      "component_id": "BOT-021-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-021-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "8df1b2e568be71591380253c154488ad41bdf41ea3ac712b2374dd7e4a805629"
+    },
+    {
+      "component_id": "BOT-021-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-021-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "569456f2c815ee8da48b72a9a7c598aa47dc7a6b15d91507acce245c71d61a20"
+    },
+    {
+      "component_id": "BOT-021-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-021-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "7f832b0ce8e1cb8f7ed4a90bc89af4025f3828a51f07f52e0836dbe39e3d4fc8"
+    },
+    {
+      "component_id": "BOT-021-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-021-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "135a81e069466a26585c9a7da51269642f2cd19d5daaefa7ea81be7bfb17707a"
+    },
+    {
+      "component_id": "BOT-021-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-021-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "4f613376002e84401c9f3daaaf8511a9cf876dab0612b37921d17f71ac875bd4"
+    },
+    {
+      "component_id": "BOT-021-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-021-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "6031a393af62cc0dcc8518852e133b87aaebaae9cd9358d8d18d156eeb71141b"
+    },
+    {
+      "component_id": "BOT-022-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-022-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "ee79d008848e63d228735e70d6d8af8ea534aee52fa7ce23d68efe6594e2256f"
+    },
+    {
+      "component_id": "BOT-022-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-022-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "676d1d28b66aa67a6fdab5285e989bdc870cc5a5fca52cb79d8b8e04e4b55e7d"
+    },
+    {
+      "component_id": "BOT-022-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-022-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "b926acc3ceb6b8ca0262bbee3a29f04dd9c9dc66b6147fdfd792b3f9947dab96"
+    },
+    {
+      "component_id": "BOT-022-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-022-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "7fef7e499f2f1b08dbc5d051de919653c06c766b3cd115934419b4e3b8783f15"
+    },
+    {
+      "component_id": "BOT-022-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-022-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "9264162bbd672dedc3c7b0d1416450db1a16b58f8d8bdaf7681bf073e53d0ab7"
+    },
+    {
+      "component_id": "BOT-022-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-022-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "ec9fc8cbc9c284570b303ac7745e07efb7e1a8f52f19a6259347b51a2e6f9d6a"
+    },
+    {
+      "component_id": "BOT-022-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-022-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "97756d011ff77f72f36f925cfafd7c98defcb03f63b9d49522a1762c6651403a"
+    },
+    {
+      "component_id": "BOT-022-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-022-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "e32c3ffb8dbd37803e20d6f384b1eb6556cb3b41e99f76aeab967c26e9ca9e1c"
+    },
+    {
+      "component_id": "BOT-023-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-023-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "3065c327d63f2f7047873d4d1c27c31d0bd48f29b3e2d8a77167f4fce54576dd"
+    },
+    {
+      "component_id": "BOT-023-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-023-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "d016326c4cd123ccc8f02ec3bc412c4d0deaf8c891e7f5fde2edf8df302ee223"
+    },
+    {
+      "component_id": "BOT-023-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-023-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "4f4521f1939db78644a5898e8d1b2ba110dd08b887733080b9822f9b0607b7a1"
+    },
+    {
+      "component_id": "BOT-023-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-023-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "b6403c4393e644d6353358711a23f79100d74448426ba20820f72a887525ceee"
+    },
+    {
+      "component_id": "BOT-023-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-023-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "0049f14a448ba146e8e925ffdd982572e1ee4d6a26d9c40eb5f6bbaf24f299f3"
+    },
+    {
+      "component_id": "BOT-023-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-023-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "7054a0e6c4d40814da2332bdb1f4e6159a651d953a59ffbcc0b62b80989b7e10"
+    },
+    {
+      "component_id": "BOT-023-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-023-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "2109b82efd6500a8eb1235fd5584847022cebcf5418043f7af5b6894c19d0958"
+    },
+    {
+      "component_id": "BOT-023-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-023-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "a18cf81c065264e563e0a6e2f5bd67cd6638f52973d7b9e4d742d231527935a1"
+    },
+    {
+      "component_id": "BOT-024-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-024-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "c74c0e13cdabf15aee4759f44178e1fa28841fb5d1843f954de1a4af5010cbe1"
+    },
+    {
+      "component_id": "BOT-024-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-024-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "c2b7b66067ec83ea4f99a27e53dc971f030c7f677425c174e46303c49bac0347"
+    },
+    {
+      "component_id": "BOT-024-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-024-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "fe17575247db3628c252c412eda964596d402355546321904729a19c0acbe89c"
+    },
+    {
+      "component_id": "BOT-024-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-024-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "885bfd9ad519b3b541574351382823815d2c00d0329516e25cac21fad3bbf01e"
+    },
+    {
+      "component_id": "BOT-024-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-024-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "7b18a5d184ee35b354ec5677eb6c7f67ea336742f62ef8d08aa2bd7b90927a92"
+    },
+    {
+      "component_id": "BOT-024-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-024-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "7e24abeef34c36a43d3a244f981fe32b9a26dd825806eb4b1106c046c884ed80"
+    },
+    {
+      "component_id": "BOT-024-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-024-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "7a1918d3afbb0711c6dc32a23dc5a187acc27242ecf3d4a2b13e04168dca44bb"
+    },
+    {
+      "component_id": "BOT-024-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch06/BOT-024-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "3cc94f2e60d22c639a1a1e2b8079034390271e1105157eeac4ad6b64822434b0"
+    },
+    {
+      "component_id": "BOT-025-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-025-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "72809410bbd2cf5bea9a0cdc06006d7bcad02360da9f546fd35404872f0c462b"
+    },
+    {
+      "component_id": "BOT-025-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-025-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "2ec596ddda59561734d88b81391887806e689e7ed33e58670c93d175f8cfc5fe"
+    },
+    {
+      "component_id": "BOT-025-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-025-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "df31ac238ceda4620d461fed5e3d76a2359791129791812c725d5d8c27b87539"
+    },
+    {
+      "component_id": "BOT-025-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-025-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "55c4b0fa463411b5437eacafeae20378fa2a905a6b895e0d0e5d175a41f6e74e"
+    },
+    {
+      "component_id": "BOT-025-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-025-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "77529c1bf634701bfd408b09cd843b0dccea4164ccf3799ca44739728f1459d3"
+    },
+    {
+      "component_id": "BOT-025-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-025-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "7785255c692c8845bbc94d39ff304d75301c851563efd53620fc19eeb52fd4d1"
+    },
+    {
+      "component_id": "BOT-025-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-025-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "23aa399fb0200d56b4829e4f19f716ca467dcd91d1bee029c2a0fee5d6c5ff98"
+    },
+    {
+      "component_id": "BOT-025-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-025-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "5eddeff62840a705a26b537b52d27fadd60fe5704b2d759949eec8d0ce972168"
+    },
+    {
+      "component_id": "BOT-026-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-026-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "6de23e0a8e6dc3a9fed18d9d65d396fd03476a98faacd529114623d64fa48f2b"
+    },
+    {
+      "component_id": "BOT-026-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-026-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "981048f400c64f96242743036fda3f6497cac256bdbdb07ef938960f261b4ff4"
+    },
+    {
+      "component_id": "BOT-026-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-026-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "d29b8300cb43d492cb05fb511247a1323578eb9a78cb7bae68e7e79156aaa981"
+    },
+    {
+      "component_id": "BOT-026-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-026-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "6d509637727f34b19dc10f38b3e6df10b12139f874a7052175a4282ce6afb499"
+    },
+    {
+      "component_id": "BOT-026-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-026-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "ed6eb0055ee7dd91b4d245e85e779ddfe7d0be85c2e00619c456573fcdd517b0"
+    },
+    {
+      "component_id": "BOT-026-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-026-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "839b9e5355a27b13adca99f4a0ffc84e5a38e87d65b116354e3ecbab2c42513a"
+    },
+    {
+      "component_id": "BOT-026-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-026-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "d552bb7f50fe3f98df9ab9ee569ca745bcb553b798173e4dc8444bd37ca39b3e"
+    },
+    {
+      "component_id": "BOT-026-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-026-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "6fc67091b5bb5bff5c2a20b8311f4685db03d74f990ead145d93fe89686fc918"
+    },
+    {
+      "component_id": "BOT-027-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-027-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "9f0fd424f272e005771dd10be882c7393af59dbcad10ca921d4eb68b73d21a02"
+    },
+    {
+      "component_id": "BOT-027-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-027-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "50676da8644202b15b7a00ea9eae5b59e33e5b9ebfd703f31ef4fbd2401c0653"
+    },
+    {
+      "component_id": "BOT-027-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-027-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "2f3dff7bdc02c298160042ee6c581821512ad13318d5459558d98296ab214b7e"
+    },
+    {
+      "component_id": "BOT-027-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-027-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "4f66636c3bb922323bfba931a5270217aa7a931072c1726bebdb4e40ae92d76a"
+    },
+    {
+      "component_id": "BOT-027-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-027-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "0a366690e899833c6af75b216a1413a2f5ed607b2d1bf1c05bd47b334f77114e"
+    },
+    {
+      "component_id": "BOT-027-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-027-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "e9a77bb20a19e5c62b0ff8f890b83f6e3fca5405593e3ffae6f665c35c52b32a"
+    },
+    {
+      "component_id": "BOT-027-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-027-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "a18702dbf875e23d91492509f3726ba4c896c774a64bafd03ce143f163e579e6"
+    },
+    {
+      "component_id": "BOT-027-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-027-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "1a2158c7573f176750916fcfb7302bf3dbf3e6faa78659e77f6ec797956aa755"
+    },
+    {
+      "component_id": "BOT-028-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-028-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "65ffa229ccdae741e03f3c0aaae4acc11378e04f3a4eefac4ffde23828668daf"
+    },
+    {
+      "component_id": "BOT-028-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-028-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "9be4d1565c76a85a8f26c37b43a15b6ff5ea2bdeaef842eaa94ee789c475fcf7"
+    },
+    {
+      "component_id": "BOT-028-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-028-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "4f4206377feb2bc34d301ec3c2faf3d920fee6511883536b86acdab1aa402e20"
+    },
+    {
+      "component_id": "BOT-028-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-028-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "d355f7055f17b59631a51153724a256c759a0e6a167a76945b6de8b50cf40cc5"
+    },
+    {
+      "component_id": "BOT-028-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-028-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "1b217eb146ae701be4925ef0d91e559564e60f04d7e1672c63f3a0c793f0a686"
+    },
+    {
+      "component_id": "BOT-028-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-028-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "e25cf880a74b3fe3a05abaa3093dbbcf0d7491726a377abdafd8f8a2fdb4e4ee"
+    },
+    {
+      "component_id": "BOT-028-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-028-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "c126303b34c7d442e28619c2c67854f5eed24380d4eaf994e588c12e5188e7b5"
+    },
+    {
+      "component_id": "BOT-028-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch07/BOT-028-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "41a23607164be97ff2fc9a3199c1a3eb4f1844e5ada8a0e831ab662e706cf6dc"
+    },
+    {
+      "component_id": "BOT-029-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-029-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "c2935e8446301ce0ad6a970f53cd1bd46d447012cf8cf964fc52340aaa663793"
+    },
+    {
+      "component_id": "BOT-029-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-029-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "2e51145ad6dd63d301e61931943ef17bd9f831d0313f85250c8dee458cdeb750"
+    },
+    {
+      "component_id": "BOT-029-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-029-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "78ce49b03581ab8b4b7fdefdfd8159f6b4019dad3f0f636f9aec052b27f07892"
+    },
+    {
+      "component_id": "BOT-029-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-029-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "80ba04546f409e92fc3be99caeacd241c1d6fba87f5da895e6bff635823590f1"
+    },
+    {
+      "component_id": "BOT-029-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-029-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "7b651659ce1dc8d8280f936ce1c923931b0530371de576d0486e9a83377332a6"
+    },
+    {
+      "component_id": "BOT-029-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-029-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "786b999b40b440dab8100c0e6be16b5bdabbee7727cde036d8cf401a78e4ee0f"
+    },
+    {
+      "component_id": "BOT-029-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-029-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "58c6cd8a51614b629510599fdd35e7e3dfab51d8d1117119c976e7a0546ace62"
+    },
+    {
+      "component_id": "BOT-029-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-029-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "2ad59c0b195b23dc9fbc65d14c08d56df4a260b9060619bfea7ae4bbf9218304"
+    },
+    {
+      "component_id": "BOT-030-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-030-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "d5e47fd24f21a1abcf95d5634f3a3c1f5e1ef742043859bafc5dfbd1167f14fc"
+    },
+    {
+      "component_id": "BOT-030-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-030-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "cfd51f7c5083c6eb369e3914d22a67f6bd931311039bcef6472e19a96f6ceb36"
+    },
+    {
+      "component_id": "BOT-030-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-030-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "4ffc3a375da23809db68a1d99e6325b259abc57ce59b218c2103f47748225812"
+    },
+    {
+      "component_id": "BOT-030-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-030-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "3c04853588930872d3233bd7ff2fb7849ac061de889293a0c53d197f0d528d2d"
+    },
+    {
+      "component_id": "BOT-030-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-030-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "6c973caeaea6cf82c9cbf023c41103ae35b9fa9f2d2961177a3048286b962a6a"
+    },
+    {
+      "component_id": "BOT-030-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-030-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "46ab7c873e02ba6531305486b4650b3e31e25a860514ee90db108a636e75f3dc"
+    },
+    {
+      "component_id": "BOT-030-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-030-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "960a1852d73c9a5af79e39e677e54d80600ff79cf9bfc0fc297f686c2240bd33"
+    },
+    {
+      "component_id": "BOT-030-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-030-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "e7cae8cd8703e38db5e5185dd5f1085154dae640255406d473244c7c80e9467c"
+    },
+    {
+      "component_id": "BOT-031-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-031-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "2b3d121593eb483b9e59679c249ab551ace673d5613559b9d0ec086b73e073aa"
+    },
+    {
+      "component_id": "BOT-031-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-031-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "921da3dc715ba2ebb23dcedf4ad78fdc044c415a323772c49a6f5a56959e7fec"
+    },
+    {
+      "component_id": "BOT-031-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-031-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "c17fd0c5a0ac1d9b67d2d6019d48a639296d4a87fef2a86fe06b14feaec678da"
+    },
+    {
+      "component_id": "BOT-031-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-031-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "4e65b5b37a4b2c7429410b7b0798364cf1ebc02ee2febe0610b2a0440d246960"
+    },
+    {
+      "component_id": "BOT-031-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-031-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "07c2f2b3b7b1a8e388010eb7346994de6b28567d54377b92de1792774e788ad0"
+    },
+    {
+      "component_id": "BOT-031-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-031-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "a3cc474507b727cb60bc362ac020a114d9741d3c285bde7d317131aa4b539953"
+    },
+    {
+      "component_id": "BOT-031-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-031-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "995fb99db37fc48a8cc91a4f14b8818d20c9356d6856eea38ee42af48c7c411d"
+    },
+    {
+      "component_id": "BOT-031-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-031-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "e1b50832db0bd735409f262bd9561bde914607756dd171b63de8e862e7f9fd3b"
+    },
+    {
+      "component_id": "BOT-032-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-032-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "c3ae24de70f6223b1b53dd0dd61ba63c1a84310ff04ebab8b41a967062f77cf4"
+    },
+    {
+      "component_id": "BOT-032-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-032-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "7b65948378cd94f3503fb5211c09bbf4317d8fefc8e96bdca9e102d62e6dd80e"
+    },
+    {
+      "component_id": "BOT-032-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-032-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "a0055e5ea425b2e0aecd002171dca3e64cb56af03d81e89fbcf40bb781d813e6"
+    },
+    {
+      "component_id": "BOT-032-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-032-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "5e96b5b04f3e20a185fd69b858f59c34dfb6203a1c4e73d97134153a401b556b"
+    },
+    {
+      "component_id": "BOT-032-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-032-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "b842d1946301dc6fc6cdbf52a0262a567c2d0ffc78928850df18ac64a3689fe1"
+    },
+    {
+      "component_id": "BOT-032-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-032-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "3d83beabe1b3a068d81fe4344df24189bdfae3cf0e4ffa8fb14f7ff7e6a3676e"
+    },
+    {
+      "component_id": "BOT-032-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-032-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "2d043e3a8ef21b8a50f049c9e73c790475eddc002b0a512489f051cc18434965"
+    },
+    {
+      "component_id": "BOT-032-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch08/BOT-032-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "5873a829b9a5b1bc31abc096361a4cc9ce4d4542205667e98bcc2c1f0395a2af"
+    },
+    {
+      "component_id": "BOT-033-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-033-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "26e2e2e55ea3495e4bf86e7ea5d81c9387d12226fd195ceb3326d4f7d8821a1f"
+    },
+    {
+      "component_id": "BOT-033-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-033-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "2ed018d0560377105a306bb28d9bd376ced67404d30da227b4a711f60eef00f5"
+    },
+    {
+      "component_id": "BOT-033-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-033-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "256d7488145e96243a05e2f25193129cdb01d9e07167c85c538b28330482ca19"
+    },
+    {
+      "component_id": "BOT-033-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-033-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "a6486a7980b02d49c5747a599add91fcbd8e1c334cdfad1c62d7c23dee9d54da"
+    },
+    {
+      "component_id": "BOT-033-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-033-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "3ae758661d368f95ae112886c0e96e21f074b04af4d12eef53a2ad12581f4edc"
+    },
+    {
+      "component_id": "BOT-033-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-033-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "c00e895bdf576019f0aae92ab2f718ed9f52ada92ccb31af77e82ec13c2f14fc"
+    },
+    {
+      "component_id": "BOT-033-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-033-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "a0a04a3118f13ad917650d1c59c7f124b25339240940f15486c6cfd03a8cd926"
+    },
+    {
+      "component_id": "BOT-033-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-033-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "399834a304c612f6163b6a8ec9c5d8502630dbbab122b53477cb06fd6f7295c4"
+    },
+    {
+      "component_id": "BOT-034-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-034-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "c4b40775463ef914296cd927b88748aa502195219ac1a8eefef8b3176f6a1c34"
+    },
+    {
+      "component_id": "BOT-034-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-034-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "bb0988b9e5dd0d17c2d8cef52e4fd372cd0b00f515beb9c5240688b2cac94691"
+    },
+    {
+      "component_id": "BOT-034-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-034-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "9c83b2e45d380481af3291a95b13d94a4b0b02965760b29adb4add7c51ec42bd"
+    },
+    {
+      "component_id": "BOT-034-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-034-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "622d005ee10c3ede42c5a4fba287e3d5727cdf1ea6796019e5e07df4189fca1b"
+    },
+    {
+      "component_id": "BOT-034-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-034-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "2ba28f506e6593738b41d9cc77fcf498b6453cccea2e5e6e274daae11439163f"
+    },
+    {
+      "component_id": "BOT-034-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-034-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "08a2fa2183c7d1426b56097e440f053688b86207465b0295e24b910c8f7d979d"
+    },
+    {
+      "component_id": "BOT-034-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-034-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "5feb59ca7158856f3daa6ed98b35b2b9507e2c9a398f6ad981820d42b0c3fc09"
+    },
+    {
+      "component_id": "BOT-034-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-034-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "c54e7dbe5c1454ad9354453498fe43cd7f43ebb198c7aff993521917e0460593"
+    },
+    {
+      "component_id": "BOT-035-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-035-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "6757d42eae560555852aee2354b437cebbe14d46b12714b16f68045e89813257"
+    },
+    {
+      "component_id": "BOT-035-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-035-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "5b12a8ca50bc3a86feefa87be11a1cf753b7eb17ee3c7d9857e2bfd9c3db3d41"
+    },
+    {
+      "component_id": "BOT-035-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-035-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "fa66d34e8b4c3b5f73fc43d017884dfce40e80e51abd192cf141bc3caf305287"
+    },
+    {
+      "component_id": "BOT-035-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-035-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "c7f79b590a50d37fdba6ec58d8c0725880bafaaa93a9b7a43b20019bd09360c6"
+    },
+    {
+      "component_id": "BOT-035-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-035-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "cb880f660cf1c1d477f261291a894f1b7e9bbac6b56500ec1daa0a7f5e8fb3bd"
+    },
+    {
+      "component_id": "BOT-035-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-035-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "7530da1c87e782e0602897175ffbcd4e04a0419eeccb6c349a265e4e2df1e121"
+    },
+    {
+      "component_id": "BOT-035-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-035-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "c7610a2835f33a13b2856c0596bc53a18d3b7d10116e1148fb921615d3f9eb8c"
+    },
+    {
+      "component_id": "BOT-035-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-035-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "2d74a3ca74a091ffea87f88fee86fecbc852b800413d4b1f48d5784d5e32eafb"
+    },
+    {
+      "component_id": "BOT-036-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-036-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "f3698e3b4c022adcd743320b02bcdc77bf68265b786e1a5d6854031029185a2f"
+    },
+    {
+      "component_id": "BOT-036-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-036-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "d5d72cd0cb34765ed41fa3b2d26b9e46617f8f58007c1afcbcfffea576584710"
+    },
+    {
+      "component_id": "BOT-036-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-036-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "8d7262d9661db4f9d4b64923aa3f7a7da66bdd91bbf61d455b152df8315d2c74"
+    },
+    {
+      "component_id": "BOT-036-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-036-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "fd230aaee53b621663eb6daf1b934f458709b6f794cf6bf21d2e9da5a8b443f3"
+    },
+    {
+      "component_id": "BOT-036-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-036-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "b29660161630d998e2c0d77c2d45f2d053c25ed87321210ef3011ae97825998c"
+    },
+    {
+      "component_id": "BOT-036-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-036-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "e8b588030fd3c1de7de40ee8bacc7bdbf990ebcbc580569f193dcd2dfe1ed62f"
+    },
+    {
+      "component_id": "BOT-036-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-036-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "efcb95d1ccdc59bddc78b0310f3ca1d8e83827f4f7f4fde597389554e7a1bcfe"
+    },
+    {
+      "component_id": "BOT-036-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch09/BOT-036-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "46d0c37fa7c6faec7d791dcc6e145dfe69f7301c5c128a056010fc86913de50f"
+    },
+    {
+      "component_id": "BOT-037-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-037-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "6ccfd5b0c96db4b1c6efbc07daaee745053af078212113ac494c738dee5cae96"
+    },
+    {
+      "component_id": "BOT-037-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-037-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "4ef459131b7ea04e27f0dfda03c6c019df224c34992d30703d95a88ba8142ed6"
+    },
+    {
+      "component_id": "BOT-037-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-037-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "c1fb70a28b40410c8b3bfd2393b592da4a8092d1c6ce3c21c536cabdac8479c0"
+    },
+    {
+      "component_id": "BOT-037-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-037-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "dba5b420486221db5eb332cff1d0a2145db2d61b95f877c92721eab924cc8f8f"
+    },
+    {
+      "component_id": "BOT-037-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-037-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "bcf6e7eb7a457704ad450c2734ce510ac837a8f6a2369d9a19d83b448ae87b0a"
+    },
+    {
+      "component_id": "BOT-037-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-037-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "22826e883c7af70180f116c3ed67e3f6d0130dfe329d8e9d7253481884e58cf8"
+    },
+    {
+      "component_id": "BOT-037-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-037-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "9e339f1007752797c768f9059e9b53302f49b9bb7dfc179466a40f2a85c75858"
+    },
+    {
+      "component_id": "BOT-037-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-037-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "400c1ec26d8cd804c4d8651cc85b0fea106e1e34f44fd6f4398c7e226d6856a0"
+    },
+    {
+      "component_id": "BOT-038-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-038-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "2c053edcf2d65e2ba2e7e1b71899aab32b3c9eacba986daffba1bd1a02de4a22"
+    },
+    {
+      "component_id": "BOT-038-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-038-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "1724f0f9c497678751cd9aa0943b09cb5e1af88e3c578017b49d4bf96e043cb3"
+    },
+    {
+      "component_id": "BOT-038-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-038-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "cae613f4a6ab3cb303c4070fc9a3d4579ed9dc04c12de89c85c55fbabddb9fb2"
+    },
+    {
+      "component_id": "BOT-038-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-038-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "6a25372f623ef92cdaa5ead7dc4ef59857baa88d66d2196e0366ab7dbc48b27f"
+    },
+    {
+      "component_id": "BOT-038-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-038-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "d265035c223fb34a1723ee53618a8ed95715a48ff4163b2313e5eec59bc35999"
+    },
+    {
+      "component_id": "BOT-038-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-038-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "10e160dcdc84c019af34e47bbeae44e9de9c992b573711e0931016d06b323dbc"
+    },
+    {
+      "component_id": "BOT-038-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-038-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "4ef60adff296cb20470657527cdd4dfc49354b365e2c035769bc6534f57167a5"
+    },
+    {
+      "component_id": "BOT-038-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-038-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "d3c7416b6bab3c569c1cc2b788aa8d4bc40eae13591f659e644db2d69e9056d3"
+    },
+    {
+      "component_id": "BOT-039-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-039-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "de5f479bd5b7c3413b8657252229d6a1497bfc6480dda63d3cad236158f48916"
+    },
+    {
+      "component_id": "BOT-039-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-039-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "9f950a0c997488741561d759b53861714e92e361329376238ed6448595452040"
+    },
+    {
+      "component_id": "BOT-039-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-039-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "3c124c82f5c6f01ab4da8e1d182662b89fde24ce849327ac19319c9128b5ff7c"
+    },
+    {
+      "component_id": "BOT-039-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-039-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "0ec46556688ce639f68c238ccdfe374d3236e23ba45428952f225d237c8e10c3"
+    },
+    {
+      "component_id": "BOT-039-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-039-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "664f501f4089c3215705f30ce85e1cd1d7d2b0ac1720eb52661254f4ed25eec2"
+    },
+    {
+      "component_id": "BOT-039-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-039-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "10080f63e42f3fa8bc15a0cdc3be76bbdc8a7f42ba17b2fca04429fdeeab7351"
+    },
+    {
+      "component_id": "BOT-039-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-039-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "6a0ea29b7aafd7cda686bfe2f9fa749c1bb88e10186d63937928d977c5ffd61e"
+    },
+    {
+      "component_id": "BOT-039-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-039-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "df6677a1af88fa4b045db79df16c0c75c9626ea3beffd30978e0607b9f4e06b1"
+    },
+    {
+      "component_id": "BOT-040-01",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-040-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "dc4ef1300c47b35745398bc943c431a6fa4f416aa98d5c1430230e73fc5e8249"
+    },
+    {
+      "component_id": "BOT-040-02",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-040-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "119d042abb439be3b2d999ba6023d4bc32e9eb824a1fa9123ae834c6098c0572"
+    },
+    {
+      "component_id": "BOT-040-03",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-040-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "ce788e863cab4559ec59a0b65920708eda7ea442627662171857f79b618f2f6d"
+    },
+    {
+      "component_id": "BOT-040-04",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-040-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "2c7d1cf8bc193006408a083cef6339ab1f8424d446e6caa03f33dee8c95b5e41"
+    },
+    {
+      "component_id": "BOT-040-05",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-040-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "7f48a29d8712109a4e87134e1ab0234aaab219d28a12e8e1c53cf4088891a4ea"
+    },
+    {
+      "component_id": "BOT-040-06",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-040-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "d2138dfb93c19547293b4a934a7453b62ae2838f1f49159adc71482405881488"
+    },
+    {
+      "component_id": "BOT-040-07",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-040-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "8c220c3ddb27c4b586deac8c905220498aaf3accfb1c6f95fdcf696bdcd76de7"
+    },
+    {
+      "component_id": "BOT-040-08",
+      "asset_family": "botanical",
+      "path": "assets/botanical/BOT-Batch10/BOT-040-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "68a5c7cf5abd25d98e77eb269fdb6b377307ac3382d36a0069c6494d5d1ceee2"
+    },
+    {
+      "component_id": "ENV-001-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-001-01.png",
+      "width_px": 263,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "a2b886191c32c96a469889b9e66a9ce97284581bb03ed75234482036124e1533"
+    },
+    {
+      "component_id": "ENV-001-02",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-001-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "1990e7fc8641dfb3054354cabee27db3a660c074777b4a7cd84d5fac7f1b8ab1"
+    },
+    {
+      "component_id": "ENV-001-03",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-001-03.png",
+      "width_px": 262,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "bb767418c733895b815ad9e534d565bc2fdf2a4a4fb84c431370d990404d9d38"
+    },
+    {
+      "component_id": "ENV-001-04",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-001-04.png",
+      "width_px": 291,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "a82b1bf4d3e386bb1d632edfe8cdfe33fdd6f7ccad9a9380f435bd7c8f5edb6a"
+    },
+    {
+      "component_id": "ENV-001-05",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-001-05.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "8021f0c75b5238455c0ad43efd839ad5cac6404934bf8516b02b99c634c672f5"
+    },
+    {
+      "component_id": "ENV-001-06",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-001-06.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "2203e335c8dd6a25afd8818dbaa08dc7f83ec39d84707baec28ef651fce63150"
+    },
+    {
+      "component_id": "ENV-001-07",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-001-07.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "483a61c20205109949568f752d7106df52db0bbea3b685a1396ce05bffe63cfd"
+    },
+    {
+      "component_id": "ENV-001-08",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-001-08.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "184c79c1bc75e564d0e4d6e6c47a9f91f2044f6e3a970172ffc1e6d5cb2cab82"
+    },
+    {
+      "component_id": "ENV-002-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-002-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "dd825056a667fd74b682863130a24ce09adb59bcf83947de2fe2026010812c26"
+    },
+    {
+      "component_id": "ENV-002-02",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-002-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "1643f2bbcc86764eb6e385da276e93fd58fe9b08149d135e68294bc85637b532"
+    },
+    {
+      "component_id": "ENV-002-03",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-002-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "67c4509fd43f8aa4bbdc8eb0cb68cc5a3d5060b2b4d13f01954bc641a24be05c"
+    },
+    {
+      "component_id": "ENV-002-04",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-002-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "ab2d7f4b6cc103411806d30f7b8ded05a9786b2b20209ae6a392496f8c7a6ba0"
+    },
+    {
+      "component_id": "ENV-003-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-003-01.png",
+      "width_px": 260,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "a59e862a989c76b47337bc6d877af2a937492c50e742993450211723ccbaef91"
+    },
+    {
+      "component_id": "ENV-004-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-004-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "f68c2e8db2a5aa14fb8b51f9e8e624f6505b7a1f89d7b15e096904101f8f9e5e"
+    },
+    {
+      "component_id": "ENV-005-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-005-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "f178abd8464c1c71985416f02d4ba4652a9e4b0b37cda15a37e15c1c0d407c9c"
+    },
+    {
+      "component_id": "ENV-005-02",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-005-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "f84de721744aec53bda041d5e56a4a39fa7a7cf12361f35fafa2fa0693bea993"
+    },
+    {
+      "component_id": "ENV-005-03",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-005-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "f6a6dda115961dcb011b1357cb0932e4ed0a3f244aaa357d65c9c27462657c89"
+    },
+    {
+      "component_id": "ENV-005-04",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-005-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "ff99d7b9c6c19fde42b7859c852486642a776cca0a69858b06dddfb5f6f80046"
+    },
+    {
+      "component_id": "ENV-006-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-006-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "acfe73deb62e2904b266dc075e24a8839435c713c1d92d018ad4ed709a1a2a83"
+    },
+    {
+      "component_id": "ENV-006-02",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-006-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "ce7723990ffa3884a16143da912b8f0dbcb240b45496f000c509eb582dbf3c87"
+    },
+    {
+      "component_id": "ENV-007-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-007-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "0d4200fbdf52fbbdeee68f1125b4b86eca2557c4f54020510283ef6a882037f9"
+    },
+    {
+      "component_id": "ENV-007-02",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-007-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "4a14a0af1ba5e42bf381bf8d1ad7f5f96475a18989d5dc90aabe44db72c2ff19"
+    },
+    {
+      "component_id": "ENV-007-03",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-007-03.png",
+      "width_px": 256,
+      "height_px": 275,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "d517dff49d60e88efbdd73502336b27ded808db408347656d5edc528e6ce1984"
+    },
+    {
+      "component_id": "ENV-007-04",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-007-04.png",
+      "width_px": 256,
+      "height_px": 275,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "48869925e6a8410bab942a1f7e5525c078389b5f972ca4e3ab90c854ead9697b"
+    },
+    {
+      "component_id": "ENV-007-05",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-007-05.png",
+      "width_px": 257,
+      "height_px": 267,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "7c68608f74901f7ed299a5679214371c37248942e98a2c14290ae8c288695933"
+    },
+    {
+      "component_id": "ENV-008-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-008-01.png",
+      "width_px": 272,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "e5f7caadb168a68a0a2b34246d978d0d90cef6643129ed00f933923ffd0ecd36"
+    },
+    {
+      "component_id": "ENV-008-02",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-008-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "2e405c5b921f8ed4138de389d278892b185d239b51975faa43e53014635b22de"
+    },
+    {
+      "component_id": "ENV-011-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-011-01.png",
+      "width_px": 360,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "06fe2dd39cb3e573f6eb7b82a2533a5cc9a2600e3124f3d87f9a097451282bdf"
+    },
+    {
+      "component_id": "ENV-011-02",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-011-02.png",
+      "width_px": 356,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "b753488ce9d464fb3289c51f552686c896f56ee9e74ca6af521e55dafb640550"
+    },
+    {
+      "component_id": "ENV-012-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-012-01.png",
+      "width_px": 469,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "95124c0acec868a003893f91627f57baab514e52b82def31fb58117d4da2d12f"
+    },
+    {
+      "component_id": "ENV-012-02",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-012-02.png",
+      "width_px": 256,
+      "height_px": 271,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "0e1de46e549b276b1f865c0c50971170b687c49899fec4ae056b8fbb6ad76152"
+    },
+    {
+      "component_id": "ENV-013-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-013-01.png",
+      "width_px": 451,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "81325babfc2ff60fa94b2c5bc7720f0ed86810657231a9a4fa4dc9346abb203e"
+    },
+    {
+      "component_id": "ENV-013-02",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-013-02.png",
+      "width_px": 446,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "9b9d7e54dd1e34139b01918e1e6011c30b9a82de2a088eb27b7cd576447cea91"
+    },
+    {
+      "component_id": "ENV-014-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-014-01.png",
+      "width_px": 512,
+      "height_px": 512,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "2cda8a02d939ae785dad8fe779c6d3512d6284835af2d6f7f3465b1da3e01788"
+    },
+    {
+      "component_id": "ENV-015-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-015-01.png",
+      "width_px": 512,
+      "height_px": 512,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "c64c4d85a51950fef46beeae3619395280d1c6ce434319e157c8f8891ce7575f"
+    },
+    {
+      "component_id": "ENV-016-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-016-01.png",
+      "width_px": 512,
+      "height_px": 512,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "9a2a3c922153ba8d271a28806f33b558b77632d71e7570e5e3cb118ad99a4dff"
+    },
+    {
+      "component_id": "ENV-017-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-017-01.png",
+      "width_px": 512,
+      "height_px": 512,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "84adfeda7c6a88e1e7cda05cdf2b420920a3c58adbd9a3610d43c293900b224f"
+    },
+    {
+      "component_id": "ENV-018-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-018-01.png",
+      "width_px": 512,
+      "height_px": 512,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "16a04537999c856d3f01c82d7d0266d38d2304c59e1113caa851f5483f54acff"
+    },
+    {
+      "component_id": "ENV-019-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-019-01.png",
+      "width_px": 273,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "75522fcf814ff68ef87ab4c5d8f4ad4d99b7c3d52ff96d73bf0452e9cd813982"
+    },
+    {
+      "component_id": "ENV-019-02",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-019-02.png",
+      "width_px": 375,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "bf660298b5303c6597ceb6743056e8a2bd344a7b0f249644afa2c62259ade0a7"
+    },
+    {
+      "component_id": "ENV-019-03",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-019-03.png",
+      "width_px": 440,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "9306fb5c20ea29c3e757bfa997ce600f0641d22fd71c32ed46364f3c35aeb618"
+    },
+    {
+      "component_id": "ENV-021-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-021-01.png",
+      "width_px": 512,
+      "height_px": 512,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "01264c807233d9275c55dc7ff3936b234e98f39338496c8d0e9c34f755f28a0e"
+    },
+    {
+      "component_id": "ENV-022-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-022-01.png",
+      "width_px": 372,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "c2752f24f186db93f997f4ebb39fd74bc08abe26c5dd3ee8103b7f68507e91f2"
+    },
+    {
+      "component_id": "ENV-022-02",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-022-02.png",
+      "width_px": 414,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "c5ea7fbfdf82633be9266c9348400ecafc021e4713bfdd04e8157eb07149088f"
+    },
+    {
+      "component_id": "ENV-022-03",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-022-03.png",
+      "width_px": 333,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "35d55d37868db091171f77d2ffe51da706cd2b01a4b5a82d50ca0de106375d3b"
+    },
+    {
+      "component_id": "ENV-023-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-023-01.png",
+      "width_px": 434,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "a708e663fcce24198ff87e99bca7ef40585d6a771a40f28ed900311749f35053"
+    },
+    {
+      "component_id": "ENV-023-02",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-023-02.png",
+      "width_px": 256,
+      "height_px": 334,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "4a718d4e55242d0c5951a8b7740f696c4699cb63b15f059ae895cbb1aafae91d"
+    },
+    {
+      "component_id": "ENV-030-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-030-01.png",
+      "width_px": 444,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "df59a409c1ea61246528a1301ce2e38e1dea5b7f10ed992b91b8b2a4f11a3e8e"
+    },
+    {
+      "component_id": "ENV-031-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-031-01.png",
+      "width_px": 406,
+      "height_px": 316,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "13e0c1c36940b029a2132a1ce045a5428794a8183888355a5651b1b519fd86b6"
+    },
+    {
+      "component_id": "ENV-032-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-032-01.png",
+      "width_px": 256,
+      "height_px": 420,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "2c3f07fc6566afeefced8db90ca8cf1b34e343891b764dd695f035bf046ace03"
+    },
+    {
+      "component_id": "ENV-032-02",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-032-02.png",
+      "width_px": 430,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "8fb1a876a41fab54cdd6d776d4f0f532f865567dd36c6c66fe6c56ef7daabd86"
+    },
+    {
+      "component_id": "ENV-032-03",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-032-03.png",
+      "width_px": 430,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "6302ba598a92683e7c289c2c05a7b3bf2e27b7d66a7defe732dc1c6992c0f89c"
+    },
+    {
+      "component_id": "ENV-032-04",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-032-04.png",
+      "width_px": 428,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "7ac8d3e6f52fc013f4c811d0d5dfa9ba9c5ff1e3ba488e622ca3abd4241762ea"
+    },
+    {
+      "component_id": "ENV-033-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-033-01.png",
+      "width_px": 442,
+      "height_px": 355,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "5709d9e69b84e15039b8a7af71224f0bec897be5e3511c8a1821a5e03f694258"
+    },
+    {
+      "component_id": "ENV-034-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-034-01.png",
+      "width_px": 404,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "168299b7f24af2d5a911fccd6bd645c012ea8681ad18ce8a8654d6a14512e471"
+    },
+    {
+      "component_id": "ENV-040-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-040-01.png",
+      "width_px": 256,
+      "height_px": 418,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "f01326218f5a97af1e21e5c15848b7cf22bca4c732655f4a5ffa5fb1edbd8095"
+    },
+    {
+      "component_id": "ENV-041-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-041-01.png",
+      "width_px": 256,
+      "height_px": 287,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "2d58e1da4de0f5e92750c1cef3b17f48a714c2396343f120100b151ca4eb59d2"
+    },
+    {
+      "component_id": "ENV-042-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-042-01.png",
+      "width_px": 256,
+      "height_px": 413,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "463c31ac1e7c198f41078422d0d217815fb0deac127ffda80e86603f8ecf8a70"
+    },
+    {
+      "component_id": "ENV-043-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-043-01.png",
+      "width_px": 256,
+      "height_px": 293,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "9b4449c176681fbf4ad2a418776e5695466dca796833e4929937ae49057c3016"
+    },
+    {
+      "component_id": "ENV-044-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-044-01.png",
+      "width_px": 338,
+      "height_px": 314,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "e67c0ea45a8e301f7d08cdfd0596edecfd543205a871bb2b9b62a5c605f39a28"
+    },
+    {
+      "component_id": "ENV-045-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-045-01.png",
+      "width_px": 349,
+      "height_px": 327,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "f2b2ab2cf6ac7af62271c4e6894fde23796e82bf9a2a810daf062b681bb6117a"
+    },
+    {
+      "component_id": "ENV-046-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-046-01.png",
+      "width_px": 289,
+      "height_px": 356,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "e1bf2de3b5c901f66abe6696e712bfe8deeba2fdf217f65d29d6d44a4889cab3"
+    },
+    {
+      "component_id": "ENV-047-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-047-01.png",
+      "width_px": 264,
+      "height_px": 360,
+      "mode": "RGBA",
+      "runtime_used": false,
+      "sha256": "4ca1f5b7ab25eb0a73de4e8cd1507190e9b4b393effdf848de68b2dde25f9131"
+    },
+    {
+      "component_id": "ENV-056-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-056-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "10a19ee93a3badf4126e908b5a67fc8efc0f8390d53b23ec575018e394e4762a"
+    },
+    {
+      "component_id": "ENV-056-02",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-056-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "a1613bdcd676e470b5520df67ed83b073e408bacedf430ccd0945225d24cbf36"
+    },
+    {
+      "component_id": "ENV-056-03",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-056-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "530bd922a251be354f8dcb103bb4e1a4009bae71a9a23a73755877ec5a98fe8c"
+    },
+    {
+      "component_id": "ENV-057-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-057-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "4d0e313fc05d641cc0e22123334d8a225744ab5bec6380035ffb13f09feb0316"
+    },
+    {
+      "component_id": "ENV-057-02",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-057-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "838ec0e0365aa2cd05a79cbe01bd433c1984123fd0f79e9a802ef05be7eb4af1"
+    },
+    {
+      "component_id": "ENV-057-03",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-057-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "7f2933c679370eaf4d2dedbd84a86429c4609fb3251cb1872cacd2b027798a34"
+    },
+    {
+      "component_id": "ENV-057-04",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-057-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "aa39b34711cdfa49c7f930de63b8c8075ee77e2b8b1986bf576ee884dbdb25c7"
+    },
+    {
+      "component_id": "ENV-058-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-058-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "c575accc68849935a2a39d6c454e6a4701a212b90408e3f30b4255446cef8cb1"
+    },
+    {
+      "component_id": "ENV-058-02",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-058-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "16e604b371b33857dd56c35e71bbc34dfd55478c3efb08475dcdfac3086a3d5a"
+    },
+    {
+      "component_id": "ENV-059-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-059-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "836ab521a8894621cb2945ce34dfe6d33440be37c223f03bbe3d4649f818869d"
+    },
+    {
+      "component_id": "ENV-059-02",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-059-02.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "b20c06cf062e9105122f61933de4cb017d53dff7675df86397c8f724740fc926"
+    },
+    {
+      "component_id": "ENV-059-03",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-059-03.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "4091ddd513e555e748b559ce4da7f55aac301cd6a110a82199ac4081f23f8086"
+    },
+    {
+      "component_id": "ENV-059-04",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-059-04.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "74292c1fb24970637c0477df8f09a6eaea79176848f7c91435f11725d3d0e13e"
+    },
+    {
+      "component_id": "ENV-060-01",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-060-01.png",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "1ee28254308ea78a3a1e4cd2eaffee8d7d2516240a991c7f4c4a242069e05286"
+    },
+    {
+      "component_id": "ENV-060-02",
+      "asset_family": "environmental",
+      "path": "assets/environmental/ENV-060-02.png",
+      "width_px": 274,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "95093cf9ca48ba7b7e0612d197b40f9a5a947535ed2fa1f3b8b2c2c628501013"
+    },
+    {
+      "component_id": "TEC-001",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-001.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "c211589811ce8fd64a38c35f42dd07b98d4bf0b70f2031e6d5b1f797c645f1f4"
+    },
+    {
+      "component_id": "TEC-002",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-002.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "4edf3ee86f888fa2d109b7221a29f8be97a100b44b34d4b3e25a8ef368cf2060"
+    },
+    {
+      "component_id": "TEC-003",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-003.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "5ca210907a0d69c06ce06072c36d49dc8be7a8ffa80ec5d69ceae57006ebed2f"
+    },
+    {
+      "component_id": "TEC-004",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-004.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "9918ee70a451e9b9fc95bed0f493b1b56da601340b313d300e161fba67abe7ee"
+    },
+    {
+      "component_id": "TEC-005",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-005.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "ee2ead7244bcf20fa698e3ca8574410003c340420fc73f43c9978e93be76c53b"
+    },
+    {
+      "component_id": "TEC-006",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-006.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "ec128b9d47ed89e9b8285d02df2dc94e0b14639f96081598b81c9e7a72c44145"
+    },
+    {
+      "component_id": "TEC-007",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-007.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "39cca809e4be8ac13b357931c14850571e440493e42e251dad13d54ba3f8218f"
+    },
+    {
+      "component_id": "TEC-008",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-008.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "47005f8be0ef88c1f4ec03cd7a8302267cb3d0635bf0b174ce53ab981b53efb5"
+    },
+    {
+      "component_id": "TEC-009",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-009.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "bb5a91c4000e2fb4910a52cc7c44d4a45366d38002fcc09cb753f91f2678ded9"
+    },
+    {
+      "component_id": "TEC-010",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-010.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "14ab470fc45a49f675f470054ef84cab9f1184c3f886fdd1aea8fec77522de13"
+    },
+    {
+      "component_id": "TEC-011",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-011.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "4e34b51d05f61182c9ff03d16b76eb587df2bf981765420a3af6a0fa5f7ab236"
+    },
+    {
+      "component_id": "TEC-012",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-012.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "ebe70d398e2eaa6092b647cc1a3871aa0e41a60c6f4f8636c4086d8a0445f4da"
+    },
+    {
+      "component_id": "TEC-013",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-013.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "09893b2753ee79e8fde7965348684e8699ad347c73bc5cb02eea5be79b32128a"
+    },
+    {
+      "component_id": "TEC-014",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-014.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "9c2abb354f81daacd92223183118e0b4d42cc850fd5233acbbaaa17d2d6ca293"
+    },
+    {
+      "component_id": "TEC-015",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-015.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "831a2697ccd24dfff2c1520ae13e5f28a3e8c0d3a35c1b07a3c04bf4fbd0c3dd"
+    },
+    {
+      "component_id": "TEC-016",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-016.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "886a7abd93e5da2d55cc692742bf26f61316ebbd750aa250650910cc678af6c8"
+    },
+    {
+      "component_id": "TEC-017",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-017.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "f87a66bcf6877735c14e10c5437ddc20abd2dcb5602f7797ebe6dafff06e1b94"
+    },
+    {
+      "component_id": "TEC-018",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-018.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "37d2f1e6c321e1c170899804dc318503e1341dab0e102007f77e37c3220aef37"
+    },
+    {
+      "component_id": "TEC-019",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-019.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "bd4da8691b72237bd9d363d99e859955b34b5d2f8412673fa48d4f55c9d01b70"
+    },
+    {
+      "component_id": "TEC-020",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-020.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "bee410f31549bfc10fada14e4963050f38f5e04e3a157de6eefc3687feb908df"
+    },
+    {
+      "component_id": "TEC-021",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-021.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "98831f2b453a8f0c7950c04f52a4a1c6bfe1d59fc4b9b1935859bcbb9c00f07b"
+    },
+    {
+      "component_id": "TEC-022",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-022.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "860fe5b239529ae6e6e6986a03bbae562bca2d20345bef155b4bed0f3069d98f"
+    },
+    {
+      "component_id": "TEC-023",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-023.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "071d839c9085359d748841d8093c20aab29a86b8ad55f0bafc733aa7fda58195"
+    },
+    {
+      "component_id": "TEC-024",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-024.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "abcc1fd6199122a506c750529dc99a2c6258c757e65d589ef8d56b23b90188d3"
+    },
+    {
+      "component_id": "TEC-025",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-025.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "8b2b2d3d78e782d28e650180bc966e9a8620ecfa20e69683ffeeeac2fd95f37c"
+    },
+    {
+      "component_id": "TEC-026",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-026.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "a793655240248afcecc884c59e760b86a3711d92399bd04cb15481869b291cf2"
+    },
+    {
+      "component_id": "TEC-027",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-027.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "2303168e7a1cd84ca52e076e1bc3e5a2ab9e5f208cba54b2a69e8b338df9fa82"
+    },
+    {
+      "component_id": "TEC-028",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-028.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "0bb63f8a61d65b582e19bde5f3a5957fdb23941d9bf5ae2e1fdf630ba85064db"
+    },
+    {
+      "component_id": "TEC-029",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-029.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "69c28642ca678d69543266c0e7545d5ad4d156e04cea416bfd865bd012917acb"
+    },
+    {
+      "component_id": "TEC-030",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-030.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "726f8851579aed3645437cbe44d0b0ef67fdcb9ff70abd3759b9088fa1095839"
+    },
+    {
+      "component_id": "TEC-031",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-031.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "4f5a9534fd518371fc7cece96ed6bf5adaddb4655a23d92f8323c1bf153199d4"
+    },
+    {
+      "component_id": "TEC-032",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-032.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "6ae0811e2122a508d566951b77c48598b1c693409c7134a5b52b67a9c73f3a3c"
+    },
+    {
+      "component_id": "TEC-033",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-033.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "dbcb248e71972ecafb4c835b3383af852a1f0d33767c40a44e7e032c5c0337af"
+    },
+    {
+      "component_id": "TEC-034",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-034.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "618676d1a8f38215f5019bf5e2e3138bb0672dda719f4217624f1fc24c52228d"
+    },
+    {
+      "component_id": "TEC-035",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-035.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "fb26cc9433707457b895a4e2c0d48a8c4041d8d937ba037bc0fc02d10f9f886a"
+    },
+    {
+      "component_id": "TEC-036",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-036.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "f450fb038ab787119fc921315f46f0aabc0c2424ed0c6dc70f74c050716d039f"
+    },
+    {
+      "component_id": "TEC-037",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-037.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "2f459dc013150a77f4996ee591aa3fc75755fc29b5eade2169352d9e2c949176"
+    },
+    {
+      "component_id": "TEC-038",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-038.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "e26179d7176edf27412a2225a00723ebae24ae50da3eedcb1f3b74601317cf2c"
+    },
+    {
+      "component_id": "TEC-039",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-039.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "d64ce54613f6e85da47b245f7337293dbc348605037aa571aecfe8304880cfd1"
+    },
+    {
+      "component_id": "TEC-040",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-040.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "ab807b0c40a5fe6567ebbe94bdbb8635da2210f919ff76ee1f9a6ed40d1510bc"
+    },
+    {
+      "component_id": "TEC-041",
+      "asset_family": "technology",
+      "path": "assets/technology/TEC-041.webp",
+      "width_px": 256,
+      "height_px": 256,
+      "mode": "RGBA",
+      "runtime_used": true,
+      "sha256": "492567e0f191bed6d6dd0cd1b895f24b4052972d43431128b24567e5941f256d"
+    }
+  ]
+}
